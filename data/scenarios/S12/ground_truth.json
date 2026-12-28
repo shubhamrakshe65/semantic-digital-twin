@@ -1,0 +1,248 @@
+{
+  "scenario": "S12",
+  "title": "Full mixed revision",
+  "changes": [
+    {
+      "tag": "PT-2502",
+      "field": "Design_Pressure_Max_barg",
+      "old": "50.9946",
+      "new": "330.9480",
+      "note": "20 % above MWP"
+    },
+    {
+      "tag": "PT-4201",
+      "field": "Design_Pressure_Max_barg",
+      "old": "7.8453",
+      "new": "12.4080",
+      "note": "20 % above MWP"
+    },
+    {
+      "tag": "PT-0505",
+      "field": "Design_Pressure_Max_barg",
+      "old": "3.4323",
+      "new": "4.2904",
+      "note": "+25 %, below MWP"
+    },
+    {
+      "tag": "PT-2702",
+      "field": "Design_Pressure_Max_barg",
+      "old": "3.4323",
+      "new": "4.2904",
+      "note": "+25 %, below MWP"
+    },
+    {
+      "tag": "PT-0604",
+      "field": "Range_Max_barg",
+      "old": "9.8066",
+      "new": "11.3740",
+      "note": "10 % above URL"
+    },
+    {
+      "tag": "PZT-2105C",
+      "field": "Design_Temp_Max_C",
+      "old": "200.0",
+      "new": "220.0",
+      "note": "above 205 C"
+    },
+    {
+      "tag": "PT-0503",
+      "field": "Sour_Service",
+      "old": "N",
+      "new": "Y",
+      "note": "sour service added"
+    },
+    {
+      "tag": "PT-8227",
+      "field": "SIL_Required",
+      "old": "0",
+      "new": "2",
+      "note": "SIL 2 added"
+    },
+    {
+      "tag": "PT-0504",
+      "field": "Gas_Group",
+      "old": "IIA&IIB",
+      "new": "IIC",
+      "note": "gas group -> IIC"
+    },
+    {
+      "tag": "PT-4702",
+      "field": "Accuracy",
+      "old": "±0.04%",
+      "new": "±0.025%",
+      "note": "accuracy tightened (not covered by rules R1-R9)"
+    },
+    {
+      "tag": "PT-5203",
+      "field": "Design_Pressure_Max_barg",
+      "old": "77.4725",
+      "new": "61.9780",
+      "note": "design pressure reduced by 20 %"
+    },
+    {
+      "tag": "PZT-0506C",
+      "field": "Service",
+      "old": "COMBUSTION AIR (MAIN BLOWER)",
+      "new": "COMBUSTION AIR (MAIN BLOWER) ",
+      "note": "trailing space (editorial)"
+    },
+    {
+      "tag": "PT-4202",
+      "field": "(tag deleted)",
+      "old": "PT-4202",
+      "new": "",
+      "note": "tag deleted"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-0503",
+    "PT-0504",
+    "PT-0505",
+    "PT-0604",
+    "PT-2502",
+    "PT-2702",
+    "PT-4201",
+    "PT-4202",
+    "PT-4702",
+    "PT-5203",
+    "PT-8227",
+    "PZT-2105C"
+  ],
+  "editorial_only_tags": [
+    "PZT-0506C"
+  ],
+  "expected_fail": {
+    "PT-0503": [
+      "R5"
+    ],
+    "PT-0604": [
+      "R3"
+    ],
+    "PT-2502": [
+      "R1"
+    ],
+    "PT-4201": [
+      "R1"
+    ],
+    "PT-8227": [
+      "R9"
+    ],
+    "PZT-2105C": [
+      "R4"
+    ]
+  },
+  "expected_pass": [
+    "PT-0504",
+    "PT-0505",
+    "PT-2702",
+    "PT-5203"
+  ],
+  "uncovered_fail": {
+    "PT-4702": "accuracy +-0.025 % required, model +-0.035 % (no rule)"
+  },
+  "deleted_tags": [
+    "PT-4202"
+  ],
+  "added_tags": [],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-003",
+      "PO_No": "PO-01",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 1530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-0604"
+      ],
+      "Committed_EUR": 1530.0,
+      "Exposure_EUR": 918.0
+    },
+    {
+      "BOM_Line": "BOM-007",
+      "PO_No": "PO-01",
+      "Status": "Delivered",
+      "Unit_Price_EUR": 2560.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-0503"
+      ],
+      "Committed_EUR": 2560.0,
+      "Exposure_EUR": 2560.0
+    },
+    {
+      "BOM_Line": "BOM-009",
+      "PO_No": "PO-02",
+      "Status": "Delivered",
+      "Unit_Price_EUR": 3400.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PZT-2105C"
+      ],
+      "Committed_EUR": 3400.0,
+      "Exposure_EUR": 3400.0
+    },
+    {
+      "BOM_Line": "BOM-018",
+      "PO_No": "PO-02",
+      "Status": "Delivered",
+      "Unit_Price_EUR": 1610.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-2502"
+      ],
+      "Committed_EUR": 1610.0,
+      "Exposure_EUR": 1610.0
+    },
+    {
+      "BOM_Line": "BOM-020",
+      "PO_No": "PO-03",
+      "Status": "PO released",
+      "Unit_Price_EUR": 1530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-4201"
+      ],
+      "Committed_EUR": 1530.0,
+      "Exposure_EUR": 229.5
+    },
+    {
+      "BOM_Line": "BOM-021",
+      "PO_No": "",
+      "Status": "Not ordered",
+      "Unit_Price_EUR": 1650.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-4202"
+      ],
+      "Committed_EUR": 1650.0,
+      "Exposure_EUR": 0.0
+    },
+    {
+      "BOM_Line": "BOM-026",
+      "PO_No": "PO-03",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 2560.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-4702"
+      ],
+      "Committed_EUR": 2560.0,
+      "Exposure_EUR": 1536.0
+    },
+    {
+      "BOM_Line": "BOM-028",
+      "PO_No": "PO-04",
+      "Status": "PO released",
+      "Unit_Price_EUR": 1650.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-8227"
+      ],
+      "Committed_EUR": 1650.0,
+      "Exposure_EUR": 247.5
+    }
+  ],
+  "committed_eur": 16490.0,
+  "exposure_eur": 10501.0,
+  "added_procurement_eur": 0.0
+}

@@ -1,0 +1,42 @@
+{
+  "scenario": "S11",
+  "title": "Editorial change only",
+  "changes": [
+    {
+      "tag": "PT-1802",
+      "field": "Service",
+      "old": "TAIL GAS (FROM E-005)",
+      "new": "Tail Gas (From E-005)",
+      "note": "spelling / capitalisation"
+    },
+    {
+      "tag": "PT-1803",
+      "field": "Special_Conditions",
+      "old": "",
+      "new": "(see note 3)",
+      "note": "note reference added"
+    },
+    {
+      "tag": "PT-8222",
+      "field": "Design_Pressure_Unit_Orig",
+      "old": "kg/cm2-g",
+      "new": "bar(g)",
+      "note": "same value, unit kg/cm2(g) -> bar(g)"
+    }
+  ],
+  "relevant_changed_tags": [],
+  "editorial_only_tags": [
+    "PT-1802",
+    "PT-1803",
+    "PT-8222"
+  ],
+  "expected_fail": {},
+  "expected_pass": [],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [],
+  "committed_eur": 0,
+  "exposure_eur": 0,
+  "added_procurement_eur": 0.0
+}

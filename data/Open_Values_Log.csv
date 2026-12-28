@@ -1,0 +1,141 @@
+Tag_No,Field,Source_Entry,Filled_Value,Rule,Basis
+PT-0701,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-0702,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-0801,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1201,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1202,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1203,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1204,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1401,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1402,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1501,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1502,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1701,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1702,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-1901,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-2102,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-2104,Range_Min_barg,0.0 (open),0.0,F2,twice the design pressure of 200 mmWC
+PT-2104,Range_Max_barg,0.9807 (open),0.0392,F2,twice the design pressure of 200 mmWC
+PT-2104,Range_Orig,0 / 1 (open),0 / 400,F2,twice the design pressure of 200 mmWC
+PT-2104,Range_Unit_Orig,kg/cm2-g (open),mmwc,F2,twice the design pressure of 200 mmWC
+PT-2104,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-2106,Range_Min_barg,0.0 (open),0.0,F2,twice the design pressure of 200 mmWC
+PT-2106,Range_Max_barg,0.9807 (open),0.0392,F2,twice the design pressure of 200 mmWC
+PT-2106,Range_Orig,0 / 1 (open),0 / 400,F2,twice the design pressure of 200 mmWC
+PT-2106,Range_Unit_Orig,kg/cm2-g (open),mmwc,F2,twice the design pressure of 200 mmWC
+PT-2106,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-2201,Range_Min_barg,0.0 (open),0.0,F2,twice the design pressure of 200 mmWC
+PT-2201,Range_Max_barg,0.9807 (open),0.0392,F2,twice the design pressure of 200 mmWC
+PT-2201,Range_Orig,0 / 1 (open),0 / 400,F2,twice the design pressure of 200 mmWC
+PT-2201,Range_Unit_Orig,kg/cm2-g (open),mmwc,F2,twice the design pressure of 200 mmWC
+PT-2201,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-2202,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-2203,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-2601,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-2602,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-2801,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-3201,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-3401,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-3404,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-3405,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-3502,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-3504,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-3601,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-4401,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PT-4501,Range_Max_barg,0.9807 (open),0.9807,F3,value given in the source adopted
+PT-8208,Operating_Pressure_Max_barg,(open),2.942,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Operating_Temp_Max_C,(open),40.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Design_Pressure_Max_barg,(open),6.8647,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Design_Pressure_Min_barg,(open),0.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Design_Temp_Max_C,(open),65.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Range_Min_barg,0.0,0.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Range_Max_barg,0.9807,5.884,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Design_Pressure_Orig,0,0 / 7,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Design_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Range_Orig,0 / 1,0 / 6,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Range_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Operating_Pressure_Orig,(open),3,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8208,Operating_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Operating_Pressure_Max_barg,(open),2.942,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Operating_Temp_Max_C,(open),40.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Design_Pressure_Max_barg,(open),6.8647,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Design_Pressure_Min_barg,(open),0.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Design_Temp_Max_C,(open),65.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Range_Min_barg,0.0,0.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Range_Max_barg,0.9807,5.884,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Design_Pressure_Orig,0,0 / 7,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Design_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Range_Orig,0 / 1,0 / 6,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Range_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Operating_Pressure_Orig,(open),3,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8209,Operating_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Operating_Pressure_Max_barg,(open),2.942,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Operating_Temp_Max_C,(open),40.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Design_Pressure_Max_barg,(open),6.8647,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Design_Pressure_Min_barg,(open),0.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Design_Temp_Max_C,(open),65.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Range_Min_barg,0.0,0.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Range_Max_barg,0.9807,5.884,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Design_Pressure_Orig,0,0 / 7,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Design_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Range_Orig,0 / 1,0 / 6,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Range_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Operating_Pressure_Orig,(open),3,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8211,Operating_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8212,Operating_Pressure_Max_barg,(open),2.5988,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Operating_Temp_Max_C,(open),95.0,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Design_Pressure_Max_barg,(open),9.3163,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Design_Pressure_Min_barg,(open),0.0,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Design_Temp_Max_C,(open),130.0,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Range_Min_barg,0.0,0.0,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Range_Max_barg,0.9807,5.884,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Design_Pressure_Orig,0,0 / 9.5,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Design_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Range_Orig,0 / 1,0 / 6,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Range_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Operating_Pressure_Orig,(open),2.65,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8212,Operating_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-3702 (LEAN AMINE (FROM AC-003))
+PT-8213,Operating_Pressure_Max_barg,(open),2.942,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Operating_Temp_Max_C,(open),40.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Design_Pressure_Max_barg,(open),6.8647,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Design_Pressure_Min_barg,(open),0.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Design_Temp_Max_C,(open),65.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Range_Min_barg,0.0,0.0,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Range_Max_barg,0.9807,5.884,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Design_Pressure_Orig,0,0 / 7,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Design_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Range_Orig,0 / 1,0 / 6,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Range_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Operating_Pressure_Orig,(open),3,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8213,Operating_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8219 (SERVICE WATER (FROM OSBL))
+PT-8227,Operating_Pressure_Max_barg,(open),0.6865,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Operating_Temp_Max_C,(open),85.0,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Design_Pressure_Max_barg,(open),3.4323,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Design_Pressure_Min_barg,(open),0.0,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Design_Temp_Max_C,(open),150.0,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Range_Min_barg,0.0,0.0,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Range_Max_barg,0.9807,1.5691,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Design_Pressure_Orig,0,0 / 3.5,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Design_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Range_Orig,0 / 1,0 / 1.6,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Range_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Operating_Pressure_Orig,(open),0.7,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PT-8227,Operating_Pressure_Unit_Orig,kg/cm2-g,kg/cm2-g,F1,copied from PT-8202 (ACID GAS ( FROM OSBL))
+PZT-2105A,Range_Min_barg,0.0 (open),0.0,F2,twice the design pressure of 200 mmWC
+PZT-2105A,Range_Max_barg,0.9807 (open),0.0392,F2,twice the design pressure of 200 mmWC
+PZT-2105A,Range_Orig,0 / 1 (open),0 / 400,F2,twice the design pressure of 200 mmWC
+PZT-2105A,Range_Unit_Orig,kg/cm2-g (open),mmwc,F2,twice the design pressure of 200 mmWC
+PZT-2105A,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PZT-2105B,Range_Min_barg,0.0 (open),0.0,F2,twice the design pressure of 200 mmWC
+PZT-2105B,Range_Max_barg,0.9807 (open),0.0392,F2,twice the design pressure of 200 mmWC
+PZT-2105B,Range_Orig,0 / 1 (open),0 / 400,F2,twice the design pressure of 200 mmWC
+PZT-2105B,Range_Unit_Orig,kg/cm2-g (open),mmwc,F2,twice the design pressure of 200 mmWC
+PZT-2105B,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PZT-2105C,Range_Min_barg,0.0 (open),0.0,F2,twice the design pressure of 200 mmWC
+PZT-2105C,Range_Max_barg,0.9807 (open),0.0392,F2,twice the design pressure of 200 mmWC
+PZT-2105C,Range_Orig,0 / 1 (open),0 / 400,F2,twice the design pressure of 200 mmWC
+PZT-2105C,Range_Unit_Orig,kg/cm2-g (open),mmwc,F2,twice the design pressure of 200 mmWC
+PZT-2105C,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PZT-3405A,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PZT-3405B,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted
+PZT-3405C,Capillary_Length_m,3 m (open),3.0,F4,value given in the source adopted

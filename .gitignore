@@ -1,0 +1,15 @@
+# confidential source data (never commit)
+data/private_CONFIDENTIAL/
+*INS-SP-*
+*.xlsm
+
+# generated at run time
+data/twin*.db
+results/latex/
+
+# environment and system files
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+~$*

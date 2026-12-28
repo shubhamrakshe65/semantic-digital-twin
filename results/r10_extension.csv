@@ -1,0 +1,3 @@
+Rule_Set,TP,FP,FN,Check_Precision,Check_Recall,Traceability,Exposure_EUR,Exposure_GT_EUR,Exposure_Dev_EUR,Exposure_Dev_Pct
+R1-R9,30,0,1,1.0,0.967741935483871,0.9655172413793104,32020.0,33556.0,-1536.0,-0.045774228155918466
+R1-R10,31,0,0,1.0,1.0,1.0,33556.0,33556.0,0.0,0.0

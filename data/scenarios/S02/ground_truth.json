@@ -1,0 +1,46 @@
+{
+  "scenario": "S02",
+  "title": "Design pressure increase within rating",
+  "changes": [
+    {
+      "tag": "PT-1301",
+      "field": "Design_Pressure_Max_barg",
+      "old": "50.9946",
+      "new": "66.2930",
+      "note": "+30 %, below MWP"
+    },
+    {
+      "tag": "PT-3402",
+      "field": "Design_Pressure_Max_barg",
+      "old": "3.4323",
+      "new": "4.4620",
+      "note": "+30 %, below MWP"
+    },
+    {
+      "tag": "PT-8201",
+      "field": "Design_Pressure_Max_barg",
+      "old": "3.4323",
+      "new": "4.4620",
+      "note": "+30 %, below MWP"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-1301",
+    "PT-3402",
+    "PT-8201"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {},
+  "expected_pass": [
+    "PT-1301",
+    "PT-3402",
+    "PT-8201"
+  ],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [],
+  "committed_eur": 0,
+  "exposure_eur": 0,
+  "added_procurement_eur": 0.0
+}

@@ -1,0 +1,7 @@
+Vendor,Vendor_Code,Family_Type,Awarded,Base_EUR,Per_Range_Step_EUR,C276_Adder_EUR,NACE_Adder_EUR,SIL_Adder_EUR,High_Temp_Fill_Adder_EUR,Lead_Time_Weeks,Basis
+Emerson,A,conventional,Y,1450,40,950,120,260,0,14,SYNTHETIC assumption for the thesis - not a vendor quotation
+Emerson,A,seal,Y,3100,40,1600,180,260,350,18,SYNTHETIC assumption for the thesis - not a vendor quotation
+Yokogawa,B,conventional,N,1380,35,900,110,240,0,16,SYNTHETIC assumption for the thesis - not a vendor quotation
+Yokogawa,B,seal,N,2950,35,1550,170,240,350,20,SYNTHETIC assumption for the thesis - not a vendor quotation
+Endress+Hauser,C,conventional,N,1520,45,1000,130,280,0,12,SYNTHETIC assumption for the thesis - not a vendor quotation
+Endress+Hauser,C,seal,N,3250,45,1700,190,280,350,16,SYNTHETIC assumption for the thesis - not a vendor quotation

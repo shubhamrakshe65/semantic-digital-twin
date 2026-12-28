@@ -1,0 +1,4869 @@
+@prefix bom: <http://example.org/sdt/bom/> .
+@prefix line: <http://example.org/sdt/line/> .
+@prefix model: <http://example.org/sdt/model/> .
+@prefix pid: <http://example.org/sdt/pid/> .
+@prefix po: <http://example.org/sdt/po/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sdt: <http://example.org/sdt#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tag: <http://example.org/sdt/tag/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sdt:BOMLine a rdfs:Class ;
+    rdfs:label "bill of materials line" .
+
+sdt:PID a rdfs:Class ;
+    rdfs:label "piping and instrumentation diagram" .
+
+sdt:PressureTransmitter a rdfs:Class ;
+    rdfs:label "pressure transmitter (tag)" .
+
+sdt:ProcessLine a rdfs:Class ;
+    rdfs:label "process line" .
+
+sdt:PurchaseOrder a rdfs:Class ;
+    rdfs:label "purchase order" .
+
+sdt:TransmitterModel a rdfs:Class ;
+    rdfs:label "catalogue model configuration" .
+
+sdt:accuracy a rdf:Property ;
+    sdt:unit "% of span" ;
+    skos:closeMatch "CFIHOS: accuracy" .
+
+sdt:calibratedRangeMax a rdf:Property ;
+    sdt:unit "bar(g)" ;
+    skos:closeMatch "CFIHOS: calibrated range upper value" .
+
+sdt:calibratedRangeMin a rdf:Property ;
+    sdt:unit "bar(g)" ;
+    skos:closeMatch "CFIHOS: calibrated range lower value" .
+
+sdt:designPressureMax a rdf:Property ;
+    sdt:unit "bar(g)" ;
+    skos:closeMatch "CFIHOS: design pressure maximum" .
+
+sdt:designTemperatureMax a rdf:Property ;
+    sdt:unit "degC" ;
+    skos:closeMatch "CFIHOS: design temperature maximum" .
+
+sdt:explosionProtection a rdf:Property ;
+    skos:closeMatch "CFIHOS: explosion protection type" .
+
+sdt:fluid a rdf:Property ;
+    skos:closeMatch "CFIHOS: process fluid" .
+
+sdt:gasGroup a rdf:Property ;
+    skos:closeMatch "CFIHOS: gas group" .
+
+sdt:hasDiaphragmSeal a rdf:Property ;
+    skos:closeMatch "CFIHOS: diaphragm seal required" .
+
+sdt:hazardousAreaZone a rdf:Property ;
+    skos:closeMatch "CFIHOS: hazardous area zone" .
+
+sdt:instrumentType a rdf:Property ;
+    skos:closeMatch "CFIHOS: instrument type" .
+
+sdt:lowerRangeLimit a rdf:Property ;
+    sdt:unit "bar(g)" ;
+    skos:closeMatch "CFIHOS: lower range limit" .
+
+sdt:maxWorkingPressure a rdf:Property ;
+    sdt:unit "bar(g)" ;
+    skos:closeMatch "CFIHOS: maximum working pressure" .
+
+sdt:naceCompliant a rdf:Property ;
+    skos:closeMatch "CFIHOS: NACE MR0175 / ISO 15156 compliance" .
+
+sdt:operatingPressureMax a rdf:Property ;
+    sdt:unit "bar(g)" ;
+    skos:closeMatch "CFIHOS: operating pressure maximum" .
+
+sdt:overpressureLimit a rdf:Property ;
+    sdt:unit "bar(g)" ;
+    skos:closeMatch "CFIHOS: overpressure limit" .
+
+sdt:processConnection a rdf:Property ;
+    skos:closeMatch "CFIHOS: process connection type and size" .
+
+sdt:processTemperatureMax a rdf:Property ;
+    sdt:unit "degC" ;
+    skos:closeMatch "CFIHOS: process temperature maximum" .
+
+sdt:processTemperatureMin a rdf:Property ;
+    sdt:unit "degC" ;
+    skos:closeMatch "CFIHOS: process temperature minimum" .
+
+sdt:sealConnection a rdf:Property ;
+    skos:closeMatch "CFIHOS: diaphragm seal connection size, rating and facing" .
+
+sdt:service a rdf:Property ;
+    skos:closeMatch "CFIHOS: service description" .
+
+sdt:silCapability a rdf:Property ;
+    skos:closeMatch "CFIHOS: safety integrity level capability" .
+
+sdt:silRequired a rdf:Property ;
+    skos:closeMatch "CFIHOS: safety integrity level" .
+
+sdt:sourService a rdf:Property ;
+    skos:closeMatch "CFIHOS: sour service requirement" .
+
+sdt:temperatureClass a rdf:Property ;
+    skos:closeMatch "CFIHOS: temperature class" .
+
+sdt:unitPrice a rdf:Property ;
+    sdt:unit "EUR" ;
+    skos:closeMatch "CFIHOS: unit price" .
+
+sdt:upperRangeLimit a rdf:Property ;
+    sdt:unit "bar(g)" ;
+    skos:closeMatch "CFIHOS: upper range limit" .
+
+sdt:wettedMaterial a rdf:Property ;
+    skos:closeMatch "CFIHOS: wetted parts material" .
+
+tag:PT-0401 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0401" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-FG-0402 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.2362 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-050 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0501 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0501" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:28_-PA-0501 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "COMBUSTION AIR (K-001 A)" ;
+    sdt:shownOn pid:PID-005 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0502 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0502" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:30_-PA-0502 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "COMBUSTION AIR (MAIN BLOWER)" ;
+    sdt:shownOn pid:PID-005 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0503 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0503" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 491.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A3E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-SH-4704 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 46.0913 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-007 ;
+    sdt:service "SH STEAM (FROM WHRS SUPERHEATER)" ;
+    sdt:shownOn pid:PID-005 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "Hastelloy C276" .
+
+tag:PT-0504 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0504" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 293.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIC" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:12_-SL-0504 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 5.6879 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "SL STEAM" ;
+    sdt:shownOn pid:PID-005 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0505 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0505" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 4.2904 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:28_-PA-0501 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "COMBUSTION AIR (MAIN BLOWER)" ;
+    sdt:shownOn pid:PID-005 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0601 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0601" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.3923 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:30_-PA-0601 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2059 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "COMBUSTION AIR (INCINERATOR BLOWER)" ;
+    sdt:shownOn pid:PID-006 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0602 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0602" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.3923 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:30_-PA-0602 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2059 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "COMBUSTION AIR (INCINERATOR BLOWER)" ;
+    sdt:shownOn pid:PID-006 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0603 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0603" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 491.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A3E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-SH-4705 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 46.0913 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-007 ;
+    sdt:service "SH STEAM (FROM WHRS SUPERHEATER)" ;
+    sdt:shownOn pid:PID-006 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "Hastelloy C276" .
+
+tag:PT-0604 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0604" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 11.374 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 293.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-SL-0603 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 5.6879 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "SL STEAM" ;
+    sdt:shownOn pid:PID-006 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0605 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0605" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.3923 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:30_-PA-0601 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.1765 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "COMBUSTION AIR (INCINERATOR BLOWER)" ;
+    sdt:shownOn pid:PID-006 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0701 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0701" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Acid Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:20_-P-0104 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-002 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "ACID GAS (FROM V-001)" ;
+    sdt:shownOn pid:PID-007 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0702 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0702" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "SOUR GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-0205 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-002 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "SOUR GAS (FROM V-002)" ;
+    sdt:shownOn pid:PID-007 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0703 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0703" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-FG-0403 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.9227 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "FUEL GAS (FROM V-004))" ;
+    sdt:shownOn pid:PID-007 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0705 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0705" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:28_-PA-0501 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "COMBUSTION AIR" ;
+    sdt:shownOn pid:PID-007 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0801 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0801" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Acid Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:20_-P-0104 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-002 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "ACID GAS (FROM V-001)" ;
+    sdt:shownOn pid:PID-008 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-0802 a sdt:PressureTransmitter ;
+    rdfs:label "PT-0802" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 1750.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4609 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "PROCESS GAS" ;
+    sdt:shownOn pid:PID-008 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1101 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1101" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.7004 ;
+    sdt:designTemperatureMax 290.2 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:16_-SH-1101 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 46.0913 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-006 ;
+    sdt:service "SH STEAM (FROM V-005)" ;
+    sdt:shownOn pid:PID-011 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1201 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1201" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 350.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1103 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4609 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "PROCESS GAS (FROM WHB-001)" ;
+    sdt:shownOn pid:PID-012 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1202 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1202" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 350.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Liquid Sulphur" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-SL-1104 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4609 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "LIQUID SULPHUR (FROM WHB-001)" ;
+    sdt:shownOn pid:PID-012 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1203 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1203" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 330.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Liquid Sulphur" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-P-1201 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4413 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "LIQUID SULPHUR (FROM E-001)" ;
+    sdt:shownOn pid:PID-012 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1204 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1204" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 330.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1205 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4413 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "PROCESS GAS (FROM E-001)" ;
+    sdt:shownOn pid:PID-012 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1205 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1205" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-SL-1207 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 5.6879 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "SL STEAM (FROM E-001)" ;
+    sdt:shownOn pid:PID-012 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1301 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1301" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 290.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-SH-4906 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 46.0913 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-006 ;
+    sdt:service "SH STEAM (FROM SH HEADER)" ;
+    sdt:shownOn pid:PID-013 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1302 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1302" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 290.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Condensate" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-CH-1305 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 45.1106 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-006 ;
+    sdt:service "CH CONDENSATE (FROM E-002)" ;
+    sdt:shownOn pid:PID-013 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1401 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1401" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 300.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1302 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4217 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "PROCESS GAS (FROM E-002)" ;
+    sdt:shownOn pid:PID-014 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1402 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1402" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 350.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1402 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.3727 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "PROCESS GAS (FROM R-001)" ;
+    sdt:shownOn pid:PID-014 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1501 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1501" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 350.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1402 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.3727 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "PROCESS GAS (FROM R-001)" ;
+    sdt:shownOn pid:PID-015 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1502 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1502" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 350.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1503 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4413 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "PROCESS GAS (FROM E-003)" ;
+    sdt:shownOn pid:PID-015 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1503 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1503" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-SL-1512 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 5.6879 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "SL STEAM (FROM E-003)" ;
+    sdt:shownOn pid:PID-015 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1601 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1601" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 290.2 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-SH-4905 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 46.0913 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-006 ;
+    sdt:service "SH STEAM (FROM SH HEADER)" ;
+    sdt:shownOn pid:PID-016 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1602 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1602" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 290.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Condensate" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:1_1_2_-CH-1603 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 45.1106 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-006 ;
+    sdt:service "CH CONDENSATE (FROM E-004)" ;
+    sdt:shownOn pid:PID-016 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1701 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1701" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 300.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1601 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.3432 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "PROCESS GAS (FROM E-004)" ;
+    sdt:shownOn pid:PID-017 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1702 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1702" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 330.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1702 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2942 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "PROCESS GAS (FROM R-002)" ;
+    sdt:shownOn pid:PID-017 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1801 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1801" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 330.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "PROCESS GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1702 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2942 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "PROCESS GAS (FROM R-002)" ;
+    sdt:shownOn pid:PID-018 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1802 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1802" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 350.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1803 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2991 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "TAIL GAS (FROM E-005)" ;
+    sdt:shownOn pid:PID-018 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1803 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1803" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-SLL-1804 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.9807 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-003 ;
+    sdt:service "SLL STEAM (FROM E-005)" ;
+    sdt:shownOn pid:PID-018 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-1901 a sdt:PressureTransmitter ;
+    rdfs:label "PT-1901" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 224.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1909 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2746 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-001 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "CLAUS TAIL GAS (FROM V-008)" ;
+    sdt:shownOn pid:PID-019 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2101 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2101" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.7004 ;
+    sdt:designTemperatureMax 290.2 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:3_-SH-4903 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 46.0913 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-018 ;
+    sdt:service "SH STEAM (FROM SH HEADER)" ;
+    sdt:shownOn pid:PID-021 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2102 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2102" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 300.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG3A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:12_-P-2109 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4707 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-016 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "DEGASSING AIR (FROM J-001 A/B)" ;
+    sdt:shownOn pid:PID-021 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2103 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2103" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-P-0503 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "DEGASSING AIR (FROM K-001 A/B)" ;
+    sdt:shownOn pid:PID-021 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2104 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2104" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.0392 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 0.0196 ;
+    sdt:designTemperatureMax 200.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Sulphur vapours" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG1A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.0 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-008 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "SULPHUR VAPOURS (SULPHUR PIT DEGASSING SECTION)" ;
+    sdt:shownOn pid:PID-021 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2106 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2106" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.0392 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 0.0196 ;
+    sdt:designTemperatureMax 200.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Sulphur vapours" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG1A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.0 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-008 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "SULPHUR VAPOURS (SULPHUR PIT DEGASSING SECTION)" ;
+    sdt:shownOn pid:PID-021 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2201 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2201" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.0392 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 0.0196 ;
+    sdt:designTemperatureMax 200.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Sulphur vapours" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG1A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.0 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-008 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "SULPHUR VAPOURS (SULPHUR PIT STORAGE SECTION)" ;
+    sdt:shownOn pid:PID-022 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2202 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2202" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 19.6133 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 12.6015 ;
+    sdt:designTemperatureMax 200.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Liquid Sulphur" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG3A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:3_-P-2201 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 9.2477 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-015 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "LIQUID SULPHUR (FROM P-004 A)" ;
+    sdt:shownOn pid:PID-022 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2203 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2203" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 19.6133 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 12.6015 ;
+    sdt:designTemperatureMax 200.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Liquid Sulphur" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG3A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:3_-P-2203 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 9.2477 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-015 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "LIQUID SULPHUR (FROM P-004 B)" ;
+    sdt:shownOn pid:PID-022 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2501 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2501" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 290.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Condensate" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:3_-CH-2503 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 45.1106 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-018 ;
+    sdt:service "CH CONDENSATE (FROM E-010)" ;
+    sdt:shownOn pid:PID-025 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2502 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2502" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 330.948 ;
+    sdt:designTemperatureMax 290.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-SH-4904 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 46.0913 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-018 ;
+    sdt:service "SH STEAM (FROM SH HEADER)" ;
+    sdt:shownOn pid:PID-025 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2503 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2503" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 224.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-1909 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2746 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "TAIL GAS (FROM V-008)" ;
+    sdt:shownOn pid:PID-025 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2504 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2504" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 270.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-2510 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2746 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "TAIL GAS (FROM E-010)" ;
+    sdt:shownOn pid:PID-025 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2601 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2601" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.5884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 270.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-2510 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.255 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-011 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "TAIL GAS (FROM E-010)" ;
+    sdt:shownOn pid:PID-026 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2602 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2602" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.3923 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 270.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-2602 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2256 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-011 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "TAIL GAS (FROM R-003)" ;
+    sdt:shownOn pid:PID-026 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2701 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2701" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.3923 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 350.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-2602 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2256 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "TAIL GAS (FROM R-003)" ;
+    sdt:shownOn pid:PID-027 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2702 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2702" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.3923 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 4.2904 ;
+    sdt:designTemperatureMax 350.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:44_-P-2701 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.2256 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "TAIL GAS (FROM E-011)" ;
+    sdt:shownOn pid:PID-027 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2703 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2703" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-SL-2705 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 5.6879 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "SL STEAM (FROM E-011)" ;
+    sdt:shownOn pid:PID-027 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-2801 a sdt:PressureTransmitter ;
+    rdfs:label "PT-2801" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.2452 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 175.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:36_-P-2803 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.1471 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-012 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "TAIL GAS (FROM C-001)" ;
+    sdt:shownOn pid:PID-028 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3201 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3201" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.049 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 80.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:36_-P-3202 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.0196 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-012 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "TAIL GAS (FROM C-002)" ;
+    sdt:shownOn pid:PID-032 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3401 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3401" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 15.6906 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 12.9448 ;
+    sdt:designTemperatureMax 90.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Amine" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG3A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:12_-P-3307 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 6.7568 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-017 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "RICH AMINE (FROM G-002 A/B)" ;
+    sdt:shownOn pid:PID-034 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3402 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3402" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Amine" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-P-3406 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 1.3925 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "LEAN AMINE (FROM C-003)" ;
+    sdt:shownOn pid:PID-034 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3403 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3403" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.9227 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Amine" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-3409 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 1.2749 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "LEAN AMINE (FROM E-012 A)" ;
+    sdt:shownOn pid:PID-034 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3404 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3404" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 3.9227 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 12.9448 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "amine" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG3A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:12_-P-3407 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 2.1575 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-017 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "RICH AMINE (FROM E-012 B)" ;
+    sdt:shownOn pid:PID-034 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3405 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3405" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Acid Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:18_-P-3401 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 1.1376 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-012 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "ACID GAS (FROM C-003)" ;
+    sdt:shownOn pid:PID-034 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3501 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3501" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:14_-SL-5012 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.4323 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "SL STEAM (FROM SL HEADER)" ;
+    sdt:shownOn pid:PID-035 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3502 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3502" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.0801 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Amine Vapor" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 1.3925 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-010 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "LEAN AMINE VAPOUR" ;
+    sdt:shownOn pid:PID-035 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3503 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3503" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Condensate" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-CL-3506 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.9227 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "CL CONDENSATE (FROM E-013)" ;
+    sdt:shownOn pid:PID-035 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3504 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3504" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.0801 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:20_-P-3504 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 1.3925 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-010 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "VAPOUR (FROM E-013)" ;
+    sdt:shownOn pid:PID-035 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3505 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3505" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 77.4725 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:14_-SL-3505 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.9227 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-018 ;
+    sdt:service "SL STEAM (FROM DS-001)" ;
+    sdt:shownOn pid:PID-035 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3601 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3601" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 110.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "H2S" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-P-3602 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.9807 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-010 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "H2S RECYCLE (FROM V-011)" ;
+    sdt:shownOn pid:PID-036 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3701 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3701" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 9.2183 ;
+    sdt:designTemperatureMax 130.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Amine" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-3703 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 4.766 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "LEAN AMINE (FROM P-008 A/B)" ;
+    sdt:shownOn pid:PID-037 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3702 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3702" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 9.3163 ;
+    sdt:designTemperatureMax 130.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Amine" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-3704 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 2.5988 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "LEAN AMINE (FROM AC-003)" ;
+    sdt:shownOn pid:PID-037 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3703 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3703" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 3.9227 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 9.3163 ;
+    sdt:designTemperatureMax 95.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Lean amine" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-3705 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 1.8927 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "LEAN AMINE (FROM E-014)" ;
+    sdt:shownOn pid:PID-037 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-3801 a sdt:PressureTransmitter ;
+    rdfs:label "PT-3801" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 10.297 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Nitrogen" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-P-3806 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 4.9033 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-014 ;
+    sdt:service "NITROGEN (FROM HEADER)" ;
+    sdt:shownOn pid:PID-038 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4201 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4201" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 12.408 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-SLL-5504 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.9807 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "SLL STEAM (FROM SLL HEADER)" ;
+    sdt:shownOn pid:PID-042 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4202 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4202" ;
+    sdt:accuracy "±0.15%" ;
+    sdt:calibratedRangeMax 0.049 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 175.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:36_-P-3202 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.0196 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-021 ;
+    sdt:service "TAIL GAS (FROM C-002)" ;
+    sdt:shownOn pid:PID-042 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4203 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4203" ;
+    sdt:accuracy "±0.15%" ;
+    sdt:calibratedRangeMax 0.049 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 175.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Tail Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:36_-P-4201 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.0196 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-021 ;
+    sdt:service "TAIL GAS (FROM E-006)" ;
+    sdt:shownOn pid:PID-042 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4204 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4204" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-SLL-5504 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.9807 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "SLL STEAM (FROM FV-4201)" ;
+    sdt:shownOn pid:PID-042 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4205 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4205" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Condensate" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-CLL-4202 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.7845 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "CLL CONDENSATE (FROM E-006)" ;
+    sdt:shownOn pid:PID-042 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4301 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4301" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-SLL-5503 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.9807 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "SLL STEAM (FROM SLL HEADER)" ;
+    sdt:shownOn pid:PID-043 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4302 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4302" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Condensate" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-CLL-4304 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.7845 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "CLL CONDENSATE (FROM E-007)" ;
+    sdt:shownOn pid:PID-043 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4401 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4401" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "SOUR GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-0207 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-019 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "SOUR GAS (FROM V-002)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4402 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4402" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.3923 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:30_-PA-4303 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.1697 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "COMBUSTION AIR (FROM E-007)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4403 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4403" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 120.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Flash Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-P-0305 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4903 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-021 ;
+    sdt:service "ARU FLASH GAS (FROM V-003)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4405 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4405" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-FG-0402 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.2362 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4501 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4501" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 1750.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "SOUR GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.0 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "SOUR GAS, FUEL GAS & PRIMARY AIR" ;
+    sdt:shownOn pid:PID-045 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4701 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4701" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 290.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-SH-XXXX ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 46.0913 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-025 ;
+    sdt:service "SH STEAM (FROM V-009)" ;
+    sdt:shownOn pid:PID-047 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-4702 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4702" ;
+    sdt:accuracy "±0.025%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 50.9946 ;
+    sdt:designTemperatureMax 490.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A3E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:16_-SH-4901 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 46.0913 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-026 ;
+    sdt:service "SH STEAM (FROM E-008)" ;
+    sdt:shownOn pid:PID-047 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "Hastelloy C276" .
+
+tag:PT-4901 a sdt:PressureTransmitter ;
+    rdfs:label "PT-4901" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 58.8399 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 77.4725 ;
+    sdt:designTemperatureMax 490.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:16_-SH-4702 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 36.2846 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-025 ;
+    sdt:service "SH STEAM (FROM DS-002)" ;
+    sdt:shownOn pid:PID-049 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5001 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5001" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 47.0719 ;
+    sdt:designTemperatureMax 485.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG3A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:14_-SL-5005 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 4.6091 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-024 ;
+    sdt:service "SL STEAM (FROM SL HEADER)" ;
+    sdt:shownOn pid:PID-050 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5002 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5002" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-SL-5044 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.4323 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "SL STEAM (FROM SL HEADER)" ;
+    sdt:shownOn pid:PID-050 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5201 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5201" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-SL-5025 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.4323 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "SL STEAM (FROM SL HEADER)" ;
+    sdt:shownOn pid:PID-052 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5202 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5202" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 77.4725 ;
+    sdt:designTemperatureMax 170.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-SL-5025 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 65.9007 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-025 ;
+    sdt:service "LP STEAM TO E-016" ;
+    sdt:shownOn pid:PID-052 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5203 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5203" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 61.978 ;
+    sdt:designTemperatureMax 170.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Feed Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-WB-8211 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 54.9172 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-025 ;
+    sdt:service "BOILER FEED WATER (TO E-016)" ;
+    sdt:shownOn pid:PID-052 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5204 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5204" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 77.4725 ;
+    sdt:designTemperatureMax 170.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Feed water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-WB-5218 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 54.9172 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-025 ;
+    sdt:service "BOILER FEED WATER (FROM E-016)" ;
+    sdt:shownOn pid:PID-052 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5301 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5301" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 145.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.4903 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "SLL STEAM (FROM SLL HEADER)" ;
+    sdt:shownOn pid:PID-053 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5401 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5401" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 15.6906 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 12.5525 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Condensate" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG3A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-CLL-5310 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 7.8453 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-024 ;
+    sdt:service "CLL CONDENSATE (FROM P-012 A/B)" ;
+    sdt:shownOn pid:PID-054 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5402 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5402" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 13.6312 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Condensate" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG3A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-CLL-5402 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 5.5898 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-024 ;
+    sdt:service "CLL CONDENSATE (FROM E-017)" ;
+    sdt:shownOn pid:PID-054 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5403 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5403" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-CWR-5403 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.9227 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "COOLING WATER (FROM E-017)" ;
+    sdt:shownOn pid:PID-054 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-5501 a sdt:PressureTransmitter ;
+    rdfs:label "PT-5501" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-SLL-5501 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.9807 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-020 ;
+    sdt:service "SLL STEAM (E-005)" ;
+    sdt:shownOn pid:PID-055 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8201 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8201" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Acid Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:16_-P-8201 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "ACID GAS ( FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8202 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8202" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Acid Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:14_-P-8202 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "ACID GAS ( FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8203 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8203" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "SOUR GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-P-8203 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "SOUR GAS (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8204 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8204" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "SOUR GAS" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-8205 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "SOUR GAS (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8205 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8205" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Flash Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-P-8207 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "FLASH GAS (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8206 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8206" ;
+    sdt:accuracy "±0.15%" ;
+    sdt:calibratedRangeMax 0.049 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 90.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Flash Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:18_-P-8208 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.0098 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "FLASH GAS (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8207 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8207" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 39.2266 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 22.065 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Hydrogen" ;
+    sdt:gasGroup "IIC" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG3A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:3_-H-8209 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 18.6326 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-029 ;
+    sdt:service "HYDROGEN ( FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8208 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8208" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-P-0101 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 2.942 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "ACID WATER ( FROM P-001 A/B)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8209 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8209" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-P-0211 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 2.942 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "SOUR WATER ( FROM P-002 A/B)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8210 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8210" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 15.6906 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 12.4544 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Liquid Sulphur" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG3A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:3_-P-2201 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 6.8647 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-029 ;
+    sdt:service "LIQUID SULPHUR (FROM P-004 A/B)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8211 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8211" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:3_-P-3611 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 2.942 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "SOUR WATER (FROM P-007)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8212 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8212" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 9.3163 ;
+    sdt:designTemperatureMax 130.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Amine" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:3_-P-4006 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 2.5988 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "AMINE ( FROM G-006)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8213 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8213" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-P-0308 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 2.942 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "SOUR WATER( FROM P-003 A/B)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8214 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8214" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-FG-8210 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.9227 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "FUEL GAS /RLNG ( FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8215 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8215" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 98.0665 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 77.4725 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Feed water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-WB-8211 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 54.9172 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-030 ;
+    sdt:service "BFW (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8216 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8216" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-CWS-8212 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 4.413 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "CWS ( FROM OSBL )" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8217 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8217" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 9.8066 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-AI-8213 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 5.0995 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "INSTRUMENT AIR (FROM OSBL )" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8218 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8218" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 9.8066 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:X_-AP-8214 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 4.413 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "PLANT AIR (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8219 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8219" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:X_-WS-8215 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 2.942 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "SERVICE WATER (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8220 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8220" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 9.8066 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:X_-WDK-8216 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.9227 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "DRINKING WATER (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8221 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8221" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 10.297 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Nitrogen" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:6_-N-8217 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 4.9033 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "NITROGEN (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8222 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8222" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 15.6906 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 11.768 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "DM Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG3A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-WDM-8218 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 7.355 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-029 ;
+    sdt:service "DM WATER (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8223 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8223" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-SL-5022 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.4323 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "SL STEAM (FROM SL HEADER)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8224 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8224" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 58.8399 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 47.0719 ;
+    sdt:designTemperatureMax 485.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "HP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:16_-SH-4702 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 32.3619 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-030 ;
+    sdt:service "SH STEAM (FROM SH HEADER)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8225 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8225" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 13.6312 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Condensate" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG3A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-CLL-5402 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 5.5898 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-029 ;
+    sdt:service "CLL CONDENSATE (FROM V-017)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8226 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8226" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 3.9227 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 65.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Water" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-CWR-7202 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 2.4517 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "COOLING WATER (FROM COOLING WATER HEADER)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8227 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8227" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 150.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Acid Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:X_-AFL-7901 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 0.6865 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-028 ;
+    sdt:service "ACID FLARE HEADER (FROM AFL HEADER)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8229 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8229" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.5707 ;
+    sdt:designTemperatureMax 100.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Blowdown" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-BD-2403 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 5.6388 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "BLOWDOWN (FROM P-011 A/B)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PT-8230 a sdt:PressureTransmitter ;
+    rdfs:label "PT-8230" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 7.8453 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "LP Steam" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:2_-SL-5048 ;
+    sdt:instrumentType "PT" ;
+    sdt:operatingPressureMax 3.4323 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-027 ;
+    sdt:service "SL (FROM OSBL)" ;
+    sdt:shownOn pid:PID-082 ;
+    sdt:silRequired 0 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0402A a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0402A" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-FG-0402 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 3.2362 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-004 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-004 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0402B a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0402B" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-FG-0402 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 3.2362 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-004 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-004 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0402C a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0402C" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-FG-0402 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 3.2362 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-004 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-004 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0506A a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0506A" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:28_-PA-0501 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-004 ;
+    sdt:service "COMBUSTION AIR (MAIN BLOWER)" ;
+    sdt:shownOn pid:PID-005 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0506B a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0506B" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:28_-PA-0501 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-004 ;
+    sdt:service "COMBUSTION AIR (MAIN BLOWER)" ;
+    sdt:shownOn pid:PID-005 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0506C a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0506C" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:28_-PA-0501 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-004 ;
+    sdt:service "COMBUSTION AIR (MAIN BLOWER) " ;
+    sdt:shownOn pid:PID-005 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0704A a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0704A" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QTQ15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-0205 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 6.541 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-005 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-007 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0704B a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0704B" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QTQ15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-0205 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 6.541 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-005 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-007 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0704C a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0704C" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 9.8066 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QTQ15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:10_-P-0205 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 6.541 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-005 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-007 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0802A a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0802A" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:28_-P-0501 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-004 ;
+    sdt:service "COMBUSTION AIR (MAIN BLOWER)" ;
+    sdt:shownOn pid:PID-008 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0802B a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0802B" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:28_-P-0501 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-004 ;
+    sdt:service "COMBUSTION AIR (MAIN BLOWER)" ;
+    sdt:shownOn pid:PID-008 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-0802C a sdt:PressureTransmitter ;
+    rdfs:label "PZT-0802C" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 1.5691 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 140.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Air" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:28_-P-0501 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.7943 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-004 ;
+    sdt:service "COMBUSTION AIR (MAIN BLOWER)" ;
+    sdt:shownOn pid:PID-008 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-2105A a sdt:PressureTransmitter ;
+    rdfs:label "PZT-2105A" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.0392 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 0.0196 ;
+    sdt:designTemperatureMax 200.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Sulphur vapours" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG1A2B11A1AI1QT_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.0 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-009 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "SULPHUR VAPORS(FROM T-001)" ;
+    sdt:shownOn pid:PID-021 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-2105B a sdt:PressureTransmitter ;
+    rdfs:label "PZT-2105B" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.0392 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 0.0196 ;
+    sdt:designTemperatureMax 200.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Sulphur vapours" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG1A2B11A1AI1QT_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.0 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-009 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "SULPHUR VAPORS(FROM T-001)" ;
+    sdt:shownOn pid:PID-021 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-2105C a sdt:PressureTransmitter ;
+    rdfs:label "PZT-2105C" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 0.0392 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 0.0196 ;
+    sdt:designTemperatureMax 220.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Sulphur vapours" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG1A2B11A1AI1QT_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.0 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-009 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "SULPHUR VAPORS(FROM T-001)" ;
+    sdt:shownOn pid:PID-021 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-3405A a sdt:PressureTransmitter ;
+    rdfs:label "PZT-3405A" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Acid Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1QTQ15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:18_-P-3401 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 1.1376 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-013 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "ACID GAS (FROM C-003)" ;
+    sdt:shownOn pid:PID-034 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-3405B a sdt:PressureTransmitter ;
+    rdfs:label "PZT-3405B" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Acid Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1QTQ15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:18_-P-3401 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 1.1376 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-013 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "ACID GAS (FROM C-003)" ;
+    sdt:shownOn pid:PID-034 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-3405C a sdt:PressureTransmitter ;
+    rdfs:label "PZT-3405C" ;
+    sdt:accuracy "±0.25%" ;
+    sdt:calibratedRangeMax 2.4517 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 160.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Flash Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "Y" ;
+    sdt:hasSelectedModel model:3051S2TG2A2B11A1AI1QTQ15_1199-316L-SIL200 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:18_-P-3401 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 1.1376 ;
+    sdt:processConnection "1 1/2\" Flanged" ;
+    sdt:procuredIn bom:BOM-013 ;
+    sdt:sealConnection "1 1/2\" 300# RF" ;
+    sdt:service "ARU FLASH GAS (FROM V-003)" ;
+    sdt:shownOn pid:PID-034 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-4404A a sdt:PressureTransmitter ;
+    rdfs:label "PZT-4404A" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 120.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Flash Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QTQ15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-P-0305 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.814 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-023 ;
+    sdt:service "ARU FLASH GAS (FROM V-003)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-4404B a sdt:PressureTransmitter ;
+    rdfs:label "PZT-4404B" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 120.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Flash Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QTQ15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-P-0305 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.814 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-023 ;
+    sdt:service "ARU FLASH GAS (FROM V-003)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-4404C a sdt:PressureTransmitter ;
+    rdfs:label "PZT-4404C" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 0.9807 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 3.4323 ;
+    sdt:designTemperatureMax 120.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Flash Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QTQ15 ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:4_-P-0305 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 0.814 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-023 ;
+    sdt:service "ARU FLASH GAS (FROM V-003)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "Y" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-4406A a sdt:PressureTransmitter ;
+    rdfs:label "PZT-4406A" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-FG-0402 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 3.2362 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-022 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-4406B a sdt:PressureTransmitter ;
+    rdfs:label "PZT-4406B" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-FG-0402 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 3.2362 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-022 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+tag:PZT-4406C a sdt:PressureTransmitter ;
+    rdfs:label "PZT-4406C" ;
+    sdt:accuracy "±0.04%" ;
+    sdt:calibratedRangeMax 5.884 ;
+    sdt:calibratedRangeMin 0.0 ;
+    sdt:designPressureMax 6.8647 ;
+    sdt:designTemperatureMax 70.0 ;
+    sdt:explosionProtection "Ex ia" ;
+    sdt:fluid "Fuel Gas" ;
+    sdt:gasGroup "IIA&IIB" ;
+    sdt:hasDiaphragmSeal "N" ;
+    sdt:hasSelectedModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:hazardousAreaZone 1 ;
+    sdt:installedOn line:8_-FG-0402 ;
+    sdt:instrumentType "PZT" ;
+    sdt:operatingPressureMax 3.2362 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:procuredIn bom:BOM-022 ;
+    sdt:service "FUEL GAS (FROM V-004)" ;
+    sdt:shownOn pid:PID-044 ;
+    sdt:silRequired 2 ;
+    sdt:sourService "N" ;
+    sdt:temperatureClass "T3" ;
+    sdt:wettedMaterial "SS316" .
+
+bom:BOM-016 a sdt:BOMLine ;
+    rdfs:label "BOM-016" ;
+    sdt:forModel model:3051S2TG3A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/090" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 1 ;
+    sdt:unitPrice 3570.0 .
+
+bom:BOM-019 a sdt:BOMLine ;
+    rdfs:label "BOM-019" ;
+    sdt:forModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:orderedOn po:PO-03 ;
+    sdt:poLine "PO-03/010" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 1 ;
+    sdt:unitPrice 3360.0 .
+
+bom:BOM-026 a sdt:BOMLine ;
+    rdfs:label "BOM-026" ;
+    sdt:forModel model:3051S2TG4A3E11A1AI1 ;
+    sdt:orderedOn po:PO-03 ;
+    sdt:poLine "PO-03/070" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 1 ;
+    sdt:unitPrice 2560.0 .
+
+line:10_-CWR-7202 a sdt:ProcessLine ;
+    rdfs:label "10\"-CWR-7202" .
+
+line:10_-CWS-8212 a sdt:ProcessLine ;
+    rdfs:label "10\"-CWS-8212" .
+
+line:10_-P-0207 a sdt:ProcessLine ;
+    rdfs:label "10\"-P-0207" .
+
+line:10_-P-3409 a sdt:ProcessLine ;
+    rdfs:label "10\"-P-3409" .
+
+line:10_-P-3703 a sdt:ProcessLine ;
+    rdfs:label "10\"-P-3703" .
+
+line:10_-P-3704 a sdt:ProcessLine ;
+    rdfs:label "10\"-P-3704" .
+
+line:10_-P-3705 a sdt:ProcessLine ;
+    rdfs:label "10\"-P-3705" .
+
+line:10_-P-8205 a sdt:ProcessLine ;
+    rdfs:label "10\"-P-8205" .
+
+line:10_-SL-5022 a sdt:ProcessLine ;
+    rdfs:label "10\"-SL-5022" .
+
+line:12_-P-2109 a sdt:ProcessLine ;
+    rdfs:label "12\"-P-2109" .
+
+line:12_-P-3307 a sdt:ProcessLine ;
+    rdfs:label "12\"-P-3307" .
+
+line:12_-P-3407 a sdt:ProcessLine ;
+    rdfs:label "12\"-P-3407" .
+
+line:12_-SL-0504 a sdt:ProcessLine ;
+    rdfs:label "12\"-SL-0504" .
+
+line:14_-P-8202 a sdt:ProcessLine ;
+    rdfs:label "14\"-P-8202" .
+
+line:14_-SL-3505 a sdt:ProcessLine ;
+    rdfs:label "14\"-SL-3505" .
+
+line:14_-SL-5005 a sdt:ProcessLine ;
+    rdfs:label "14\"-SL-5005" .
+
+line:14_-SL-5012 a sdt:ProcessLine ;
+    rdfs:label "14\"-SL-5012" .
+
+line:16_-P-8201 a sdt:ProcessLine ;
+    rdfs:label "16\"-P-8201" .
+
+line:16_-SH-1101 a sdt:ProcessLine ;
+    rdfs:label "16\"-SH-1101" .
+
+line:16_-SH-4901 a sdt:ProcessLine ;
+    rdfs:label "16\"-SH-4901" .
+
+line:18_-P-8208 a sdt:ProcessLine ;
+    rdfs:label "18\"-P-8208" .
+
+line:1_1_2_-CH-1603 a sdt:ProcessLine ;
+    rdfs:label "1 1/2\"-CH-1603" .
+
+line:20_-P-3504 a sdt:ProcessLine ;
+    rdfs:label "20\"-P-3504" .
+
+line:2_-AI-8213 a sdt:ProcessLine ;
+    rdfs:label "2\"-AI-8213" .
+
+line:2_-BD-2403 a sdt:ProcessLine ;
+    rdfs:label "2\"-BD-2403" .
+
+line:2_-CH-1305 a sdt:ProcessLine ;
+    rdfs:label "2\"-CH-1305" .
+
+line:2_-CLL-4202 a sdt:ProcessLine ;
+    rdfs:label "2\"-CLL-4202" .
+
+line:2_-CLL-4304 a sdt:ProcessLine ;
+    rdfs:label "2\"-CLL-4304" .
+
+line:2_-P-0101 a sdt:ProcessLine ;
+    rdfs:label "2\"-P-0101" .
+
+line:2_-P-0211 a sdt:ProcessLine ;
+    rdfs:label "2\"-P-0211" .
+
+line:2_-P-0308 a sdt:ProcessLine ;
+    rdfs:label "2\"-P-0308" .
+
+line:2_-P-3806 a sdt:ProcessLine ;
+    rdfs:label "2\"-P-3806" .
+
+line:2_-SL-5048 a sdt:ProcessLine ;
+    rdfs:label "2\"-SL-5048" .
+
+line:30_-PA-0502 a sdt:ProcessLine ;
+    rdfs:label "30\"-PA-0502" .
+
+line:30_-PA-0602 a sdt:ProcessLine ;
+    rdfs:label "30\"-PA-0602" .
+
+line:30_-PA-4303 a sdt:ProcessLine ;
+    rdfs:label "30\"-PA-4303" .
+
+line:36_-P-2803 a sdt:ProcessLine ;
+    rdfs:label "36\"-P-2803" .
+
+line:36_-P-4201 a sdt:ProcessLine ;
+    rdfs:label "36\"-P-4201" .
+
+line:3_-CH-2503 a sdt:ProcessLine ;
+    rdfs:label "3\"-CH-2503" .
+
+line:3_-H-8209 a sdt:ProcessLine ;
+    rdfs:label "3\"-H-8209" .
+
+line:3_-P-2203 a sdt:ProcessLine ;
+    rdfs:label "3\"-P-2203" .
+
+line:3_-P-3611 a sdt:ProcessLine ;
+    rdfs:label "3\"-P-3611" .
+
+line:3_-P-4006 a sdt:ProcessLine ;
+    rdfs:label "3\"-P-4006" .
+
+line:3_-SH-4903 a sdt:ProcessLine ;
+    rdfs:label "3\"-SH-4903" .
+
+line:44_-P-1103 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-1103" .
+
+line:44_-P-1205 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-1205" .
+
+line:44_-P-1302 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-1302" .
+
+line:44_-P-1503 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-1503" .
+
+line:44_-P-1601 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-1601" .
+
+line:44_-P-1803 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-1803" .
+
+line:44_-P-2701 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-2701" .
+
+line:4_-CL-3506 a sdt:ProcessLine ;
+    rdfs:label "4\"-CL-3506" .
+
+line:4_-CLL-5310 a sdt:ProcessLine ;
+    rdfs:label "4\"-CLL-5310" .
+
+line:4_-FG-0403 a sdt:ProcessLine ;
+    rdfs:label "4\"-FG-0403" .
+
+line:4_-P-8207 a sdt:ProcessLine ;
+    rdfs:label "4\"-P-8207" .
+
+line:4_-SH-4705 a sdt:ProcessLine ;
+    rdfs:label "4\"-SH-4705" .
+
+line:4_-SH-4905 a sdt:ProcessLine ;
+    rdfs:label "4\"-SH-4905" .
+
+line:4_-SLL-5503 a sdt:ProcessLine ;
+    rdfs:label "4\"-SLL-5503" .
+
+line:4_-WDM-8218 a sdt:ProcessLine ;
+    rdfs:label "4\"-WDM-8218" .
+
+line:6_-CWR-5403 a sdt:ProcessLine ;
+    rdfs:label "6\"-CWR-5403" .
+
+line:6_-FG-8210 a sdt:ProcessLine ;
+    rdfs:label "6\"-FG-8210" .
+
+line:6_-N-8217 a sdt:ProcessLine ;
+    rdfs:label "6\"-N-8217" .
+
+line:6_-P-0503 a sdt:ProcessLine ;
+    rdfs:label "6\"-P-0503" .
+
+line:6_-P-1201 a sdt:ProcessLine ;
+    rdfs:label "6\"-P-1201" .
+
+line:6_-P-3406 a sdt:ProcessLine ;
+    rdfs:label "6\"-P-3406" .
+
+line:6_-P-3602 a sdt:ProcessLine ;
+    rdfs:label "6\"-P-3602" .
+
+line:6_-SH-4904 a sdt:ProcessLine ;
+    rdfs:label "6\"-SH-4904" .
+
+line:6_-SH-4906 a sdt:ProcessLine ;
+    rdfs:label "6\"-SH-4906" .
+
+line:6_-SH-XXXX a sdt:ProcessLine ;
+    rdfs:label "6\"-SH-XXXX" .
+
+line:6_-SL-0603 a sdt:ProcessLine ;
+    rdfs:label "6\"-SL-0603" .
+
+line:6_-SL-1104 a sdt:ProcessLine ;
+    rdfs:label "6\"-SL-1104" .
+
+line:6_-SL-2705 a sdt:ProcessLine ;
+    rdfs:label "6\"-SL-2705" .
+
+line:6_-WB-5218 a sdt:ProcessLine ;
+    rdfs:label "6\"-WB-5218" .
+
+line:8_-P-8203 a sdt:ProcessLine ;
+    rdfs:label "8\"-P-8203" .
+
+line:8_-SH-4704 a sdt:ProcessLine ;
+    rdfs:label "8\"-SH-4704" .
+
+line:8_-SL-1207 a sdt:ProcessLine ;
+    rdfs:label "8\"-SL-1207" .
+
+line:8_-SL-1512 a sdt:ProcessLine ;
+    rdfs:label "8\"-SL-1512" .
+
+line:8_-SL-5044 a sdt:ProcessLine ;
+    rdfs:label "8\"-SL-5044" .
+
+line:8_-SLL-1804 a sdt:ProcessLine ;
+    rdfs:label "8\"-SLL-1804" .
+
+line:8_-SLL-5501 a sdt:ProcessLine ;
+    rdfs:label "8\"-SLL-5501" .
+
+line:X_-AFL-7901 a sdt:ProcessLine ;
+    rdfs:label "X\"-AFL-7901" .
+
+line:X_-AP-8214 a sdt:ProcessLine ;
+    rdfs:label "X\"-AP-8214" .
+
+line:X_-WDK-8216 a sdt:ProcessLine ;
+    rdfs:label "X\"-WDK-8216" .
+
+line:X_-WS-8215 a sdt:ProcessLine ;
+    rdfs:label "X\"-WS-8215" .
+
+pid:PID-011 a sdt:PID ;
+    rdfs:label "PID-011" .
+
+pid:PID-019 a sdt:PID ;
+    rdfs:label "PID-019" .
+
+pid:PID-028 a sdt:PID ;
+    rdfs:label "PID-028" .
+
+pid:PID-032 a sdt:PID ;
+    rdfs:label "PID-032" .
+
+pid:PID-036 a sdt:PID ;
+    rdfs:label "PID-036" .
+
+pid:PID-038 a sdt:PID ;
+    rdfs:label "PID-038" .
+
+pid:PID-045 a sdt:PID ;
+    rdfs:label "PID-045" .
+
+pid:PID-049 a sdt:PID ;
+    rdfs:label "PID-049" .
+
+pid:PID-053 a sdt:PID ;
+    rdfs:label "PID-053" .
+
+pid:PID-055 a sdt:PID ;
+    rdfs:label "PID-055" .
+
+po:PO-04 a sdt:PurchaseOrder ;
+    rdfs:label "PO-04" .
+
+bom:BOM-007 a sdt:BOMLine ;
+    rdfs:label "BOM-007" ;
+    sdt:forModel model:3051S2TG4A3E11A1AI1 ;
+    sdt:orderedOn po:PO-01 ;
+    sdt:poLine "PO-01/070" ;
+    sdt:procurementStatus "Delivered" ;
+    sdt:quantity 2 ;
+    sdt:unitPrice 2560.0 .
+
+bom:BOM-011 a sdt:BOMLine ;
+    rdfs:label "BOM-011" ;
+    sdt:forModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/040" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 2 ;
+    sdt:unitPrice 3530.0 .
+
+bom:BOM-015 a sdt:BOMLine ;
+    rdfs:label "BOM-015" ;
+    sdt:forModel model:3051S2TG3A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/080" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 2 ;
+    sdt:unitPrice 3220.0 .
+
+bom:BOM-017 a sdt:BOMLine ;
+    rdfs:label "BOM-017" ;
+    sdt:forModel model:3051S2TG3A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/100" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 2 ;
+    sdt:unitPrice 3400.0 .
+
+bom:BOM-030 a sdt:BOMLine ;
+    rdfs:label "BOM-030" ;
+    sdt:forModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:procurementStatus "Not ordered" ;
+    sdt:quantity 2 ;
+    sdt:unitPrice 1610.0 .
+
+line:16_-SH-4702 a sdt:ProcessLine ;
+    rdfs:label "16\"-SH-4702" .
+
+line:20_-P-0104 a sdt:ProcessLine ;
+    rdfs:label "20\"-P-0104" .
+
+line:30_-PA-0601 a sdt:ProcessLine ;
+    rdfs:label "30\"-PA-0601" .
+
+line:36_-P-3202 a sdt:ProcessLine ;
+    rdfs:label "36\"-P-3202" .
+
+line:3_-P-2201 a sdt:ProcessLine ;
+    rdfs:label "3\"-P-2201" .
+
+line:44_-P-1402 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-1402" .
+
+line:44_-P-1702 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-1702" .
+
+line:44_-P-1909 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-1909" .
+
+line:44_-P-2510 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-2510" .
+
+line:44_-P-2602 a sdt:ProcessLine ;
+    rdfs:label "44\"-P-2602" .
+
+line:4_-CLL-5402 a sdt:ProcessLine ;
+    rdfs:label "4\"-CLL-5402" .
+
+line:6_-SLL-5504 a sdt:ProcessLine ;
+    rdfs:label "6\"-SLL-5504" .
+
+line:6_-WB-8211 a sdt:ProcessLine ;
+    rdfs:label "6\"-WB-8211" .
+
+line:8_-SL-5025 a sdt:ProcessLine ;
+    rdfs:label "8\"-SL-5025" .
+
+model:3051S2TG3A2B11A1AI1_1199-316L-SIL705 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG3A2B11A1AI1+1199-316L-SIL705" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 55.15 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 110.32 ;
+    sdt:processConnection "1 1/2\" Cl.300 RF" ;
+    sdt:processTemperatureMax 370.0 ;
+    sdt:processTemperatureMin 20.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 3570.0 ;
+    sdt:upperRangeLimit 55.15 ;
+    sdt:wettedMaterial "316L" .
+
+pid:PID-013 a sdt:PID ;
+    rdfs:label "PID-013" .
+
+pid:PID-014 a sdt:PID ;
+    rdfs:label "PID-014" .
+
+pid:PID-016 a sdt:PID ;
+    rdfs:label "PID-016" .
+
+pid:PID-017 a sdt:PID ;
+    rdfs:label "PID-017" .
+
+pid:PID-026 a sdt:PID ;
+    rdfs:label "PID-026" .
+
+pid:PID-043 a sdt:PID ;
+    rdfs:label "PID-043" .
+
+pid:PID-047 a sdt:PID ;
+    rdfs:label "PID-047" .
+
+bom:BOM-002 a sdt:BOMLine ;
+    rdfs:label "BOM-002" ;
+    sdt:forModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:orderedOn po:PO-01 ;
+    sdt:poLine "PO-01/020" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 3360.0 .
+
+bom:BOM-005 a sdt:BOMLine ;
+    rdfs:label "BOM-005" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1QTQ15 ;
+    sdt:orderedOn po:PO-01 ;
+    sdt:poLine "PO-01/050" ;
+    sdt:procurementStatus "Delivered" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 1910.0 .
+
+bom:BOM-008 a sdt:BOMLine ;
+    rdfs:label "BOM-008" ;
+    sdt:forModel model:3051S2TG1A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/010" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 3140.0 .
+
+bom:BOM-009 a sdt:BOMLine ;
+    rdfs:label "BOM-009" ;
+    sdt:forModel model:3051S2TG1A2B11A1AI1QT_1199-316L-SIL200 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/020" ;
+    sdt:procurementStatus "Delivered" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 3400.0 .
+
+bom:BOM-010 a sdt:BOMLine ;
+    rdfs:label "BOM-010" ;
+    sdt:forModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL200 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/030" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 3180.0 .
+
+bom:BOM-012 a sdt:BOMLine ;
+    rdfs:label "BOM-012" ;
+    sdt:forModel model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/050" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 3360.0 .
+
+bom:BOM-013 a sdt:BOMLine ;
+    rdfs:label "BOM-013" ;
+    sdt:forModel model:3051S2TG2A2B11A1AI1QTQ15_1199-316L-SIL200 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/060" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 3620.0 .
+
+bom:BOM-021 a sdt:BOMLine ;
+    rdfs:label "BOM-021" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:procurementStatus "Not ordered" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 1650.0 .
+
+bom:BOM-022 a sdt:BOMLine ;
+    rdfs:label "BOM-022" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:orderedOn po:PO-03 ;
+    sdt:poLine "PO-03/030" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 1790.0 .
+
+bom:BOM-023 a sdt:BOMLine ;
+    rdfs:label "BOM-023" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1QTQ15 ;
+    sdt:orderedOn po:PO-03 ;
+    sdt:poLine "PO-03/040" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 1910.0 .
+
+bom:BOM-024 a sdt:BOMLine ;
+    rdfs:label "BOM-024" ;
+    sdt:forModel model:3051S2TG3A2E11A1AI1 ;
+    sdt:orderedOn po:PO-03 ;
+    sdt:poLine "PO-03/050" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 3 ;
+    sdt:unitPrice 1570.0 .
+
+line:28_-P-0501 a sdt:ProcessLine ;
+    rdfs:label "28\"-P-0501" .
+
+model:3051S2TG3A2B11A1AI1Q15_1199-316L-SIL200 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG3A2B11A1AI1Q15+1199-316L-SIL200" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 55.15 ;
+    sdt:naceCompliant "Y" ;
+    sdt:overpressureLimit 110.32 ;
+    sdt:processConnection "1 1/2\" Cl.300 RF" ;
+    sdt:processTemperatureMax 205.0 ;
+    sdt:processTemperatureMin -45.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 3400.0 ;
+    sdt:upperRangeLimit 55.15 ;
+    sdt:wettedMaterial "316L" .
+
+model:3051S2TG3A2B11A1AI1_1199-316L-SIL200 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG3A2B11A1AI1+1199-316L-SIL200" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 55.15 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 110.32 ;
+    sdt:processConnection "1 1/2\" Cl.300 RF" ;
+    sdt:processTemperatureMax 205.0 ;
+    sdt:processTemperatureMin -45.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 3220.0 ;
+    sdt:upperRangeLimit 55.15 ;
+    sdt:wettedMaterial "316L" .
+
+pid:PID-004 a sdt:PID ;
+    rdfs:label "PID-004" .
+
+pid:PID-015 a sdt:PID ;
+    rdfs:label "PID-015" .
+
+pid:PID-018 a sdt:PID ;
+    rdfs:label "PID-018" .
+
+pid:PID-022 a sdt:PID ;
+    rdfs:label "PID-022" .
+
+pid:PID-027 a sdt:PID ;
+    rdfs:label "PID-027" .
+
+pid:PID-037 a sdt:PID ;
+    rdfs:label "PID-037" .
+
+pid:PID-050 a sdt:PID ;
+    rdfs:label "PID-050" .
+
+pid:PID-054 a sdt:PID ;
+    rdfs:label "PID-054" .
+
+bom:BOM-018 a sdt:BOMLine ;
+    rdfs:label "BOM-018" ;
+    sdt:forModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/110" ;
+    sdt:procurementStatus "Delivered" ;
+    sdt:quantity 4 ;
+    sdt:unitPrice 1610.0 .
+
+bom:BOM-029 a sdt:BOMLine ;
+    rdfs:label "BOM-029" ;
+    sdt:forModel model:3051S2TG3A2E11A1AI1 ;
+    sdt:procurementStatus "Not ordered" ;
+    sdt:quantity 4 ;
+    sdt:unitPrice 1570.0 .
+
+line:10_-P-0205 a sdt:ProcessLine ;
+    rdfs:label "10\"-P-0205" .
+
+line:18_-P-3401 a sdt:ProcessLine ;
+    rdfs:label "18\"-P-3401" .
+
+line:4_-P-0305 a sdt:ProcessLine ;
+    rdfs:label "4\"-P-0305" .
+
+model:3051S2TG1A2B11A1AI1QT_1199-316L-SIL200 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG1A2B11A1AI1QT+1199-316L-SIL200" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 2.06 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 51.71 ;
+    sdt:processConnection "1 1/2\" Cl.300 RF" ;
+    sdt:processTemperatureMax 205.0 ;
+    sdt:processTemperatureMin -45.0 ;
+    sdt:silCapability 2 ;
+    sdt:unitPrice 3400.0 ;
+    sdt:upperRangeLimit 2.06 ;
+    sdt:wettedMaterial "316L" .
+
+model:3051S2TG1A2B11A1AI1_1199-316L-SIL200 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG1A2B11A1AI1+1199-316L-SIL200" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 2.06 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 51.71 ;
+    sdt:processConnection "1 1/2\" Cl.300 RF" ;
+    sdt:processTemperatureMax 205.0 ;
+    sdt:processTemperatureMin -45.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 3140.0 ;
+    sdt:upperRangeLimit 2.06 ;
+    sdt:wettedMaterial "316L" .
+
+model:3051S2TG2A2B11A1AI1QTQ15_1199-316L-SIL200 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG2A2B11A1AI1QTQ15+1199-316L-SIL200" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 10.34 ;
+    sdt:naceCompliant "Y" ;
+    sdt:overpressureLimit 103.42 ;
+    sdt:processConnection "1 1/2\" Cl.300 RF" ;
+    sdt:processTemperatureMax 205.0 ;
+    sdt:processTemperatureMin -45.0 ;
+    sdt:silCapability 2 ;
+    sdt:unitPrice 3620.0 ;
+    sdt:upperRangeLimit 10.34 ;
+    sdt:wettedMaterial "316L" .
+
+model:3051S2TG2A2B11A1AI1_1199-316L-SIL200 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG2A2B11A1AI1+1199-316L-SIL200" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 10.34 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 103.42 ;
+    sdt:processConnection "1 1/2\" Cl.300 RF" ;
+    sdt:processTemperatureMax 205.0 ;
+    sdt:processTemperatureMin -45.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 3180.0 ;
+    sdt:upperRangeLimit 10.34 ;
+    sdt:wettedMaterial "316L" .
+
+pid:PID-025 a sdt:PID ;
+    rdfs:label "PID-025" .
+
+pid:PID-052 a sdt:PID ;
+    rdfs:label "PID-052" .
+
+bom:BOM-006 a sdt:BOMLine ;
+    rdfs:label "BOM-006" ;
+    sdt:forModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:orderedOn po:PO-01 ;
+    sdt:poLine "PO-01/060" ;
+    sdt:procurementStatus "Delivered" ;
+    sdt:quantity 5 ;
+    sdt:unitPrice 1610.0 .
+
+bom:BOM-025 a sdt:BOMLine ;
+    rdfs:label "BOM-025" ;
+    sdt:forModel model:3051S2TG4A2E11A1AI1 ;
+    sdt:orderedOn po:PO-03 ;
+    sdt:poLine "PO-03/060" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 5 ;
+    sdt:unitPrice 1610.0 .
+
+model:3051S2TG4A3E11A1AI1 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG4A3E11A1AI1" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 275.79 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 413.69 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:processTemperatureMax 121.0 ;
+    sdt:processTemperatureMin -40.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 2560.0 ;
+    sdt:upperRangeLimit 275.79 ;
+    sdt:wettedMaterial "C276" .
+
+pid:PID-006 a sdt:PID ;
+    rdfs:label "PID-006" .
+
+pid:PID-008 a sdt:PID ;
+    rdfs:label "PID-008" .
+
+pid:PID-012 a sdt:PID ;
+    rdfs:label "PID-012" .
+
+pid:PID-035 a sdt:PID ;
+    rdfs:label "PID-035" .
+
+pid:PID-042 a sdt:PID ;
+    rdfs:label "PID-042" .
+
+line:28_-PA-0501 a sdt:ProcessLine ;
+    rdfs:label "28\"-PA-0501" .
+
+pid:PID-007 a sdt:PID ;
+    rdfs:label "PID-007" .
+
+po:PO-01 a sdt:PurchaseOrder ;
+    rdfs:label "PO-01" .
+
+po:PO-03 a sdt:PurchaseOrder ;
+    rdfs:label "PO-03" .
+
+line:8_-FG-0402 a sdt:ProcessLine ;
+    rdfs:label "8\"-FG-0402" .
+
+model:3051S2TG2A2E11A1AI1QTQ15 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG2A2E11A1AI1QTQ15" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 10.34 ;
+    sdt:naceCompliant "Y" ;
+    sdt:overpressureLimit 103.42 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:processTemperatureMax 121.0 ;
+    sdt:processTemperatureMin -40.0 ;
+    sdt:silCapability 2 ;
+    sdt:unitPrice 1910.0 ;
+    sdt:upperRangeLimit 10.34 ;
+    sdt:wettedMaterial "316L" .
+
+pid:PID-005 a sdt:PID ;
+    rdfs:label "PID-005" .
+
+pid:PID-021 a sdt:PID ;
+    rdfs:label "PID-021" .
+
+pid:PID-034 a sdt:PID ;
+    rdfs:label "PID-034" .
+
+bom:BOM-004 a sdt:BOMLine ;
+    rdfs:label "BOM-004" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1QT ;
+    sdt:orderedOn po:PO-01 ;
+    sdt:poLine "PO-01/040" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 9 ;
+    sdt:unitPrice 1790.0 .
+
+model:3051S2TG3A2E11A1AI1 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG3A2E11A1AI1" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 55.15 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 110.32 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:processTemperatureMax 121.0 ;
+    sdt:processTemperatureMin -40.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 1570.0 ;
+    sdt:upperRangeLimit 55.15 ;
+    sdt:wettedMaterial "316L" .
+
+bom:BOM-028 a sdt:BOMLine ;
+    rdfs:label "BOM-028" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1Q15 ;
+    sdt:orderedOn po:PO-04 ;
+    sdt:poLine "PO-04/010" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 10 ;
+    sdt:unitPrice 1650.0 .
+
+model:3051S2TG2A2B11A1AI1Q15_1199-316L-SIL200 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG2A2B11A1AI1Q15+1199-316L-SIL200" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 10.34 ;
+    sdt:naceCompliant "Y" ;
+    sdt:overpressureLimit 103.42 ;
+    sdt:processConnection "1 1/2\" Cl.300 RF" ;
+    sdt:processTemperatureMax 205.0 ;
+    sdt:processTemperatureMin -45.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 3360.0 ;
+    sdt:upperRangeLimit 10.34 ;
+    sdt:wettedMaterial "316L" .
+
+pid:PID-044 a sdt:PID ;
+    rdfs:label "PID-044" .
+
+bom:BOM-001 a sdt:BOMLine ;
+    rdfs:label "BOM-001" ;
+    sdt:forModel model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 ;
+    sdt:orderedOn po:PO-01 ;
+    sdt:poLine "PO-01/010" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 11 ;
+    sdt:unitPrice 3530.0 .
+
+po:PO-02 a sdt:PurchaseOrder ;
+    rdfs:label "PO-02" .
+
+bom:BOM-020 a sdt:BOMLine ;
+    rdfs:label "BOM-020" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:orderedOn po:PO-03 ;
+    sdt:poLine "PO-03/020" ;
+    sdt:procurementStatus "PO released" ;
+    sdt:quantity 13 ;
+    sdt:unitPrice 1530.0 .
+
+bom:BOM-027 a sdt:BOMLine ;
+    rdfs:label "BOM-027" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:procurementStatus "Not ordered" ;
+    sdt:quantity 13 ;
+    sdt:unitPrice 1530.0 .
+
+bom:BOM-014 a sdt:BOMLine ;
+    rdfs:label "BOM-014" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:orderedOn po:PO-02 ;
+    sdt:poLine "PO-02/070" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 14 ;
+    sdt:unitPrice 1530.0 .
+
+model:3051S2TG2A2E11A1AI1QT a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG2A2E11A1AI1QT" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 10.34 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 103.42 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:processTemperatureMax 121.0 ;
+    sdt:processTemperatureMin -40.0 ;
+    sdt:silCapability 2 ;
+    sdt:unitPrice 1790.0 ;
+    sdt:upperRangeLimit 10.34 ;
+    sdt:wettedMaterial "316L" .
+
+model:3051S2TG2A2B11A1AI1_1199-316L-SIL705 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG2A2B11A1AI1+1199-316L-SIL705" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 10.34 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 103.42 ;
+    sdt:processConnection "1 1/2\" Cl.300 RF" ;
+    sdt:processTemperatureMax 370.0 ;
+    sdt:processTemperatureMin 20.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 3530.0 ;
+    sdt:upperRangeLimit 10.34 ;
+    sdt:wettedMaterial "316L" .
+
+model:3051S2TG2A2E11A1AI1Q15 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG2A2E11A1AI1Q15" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 10.34 ;
+    sdt:naceCompliant "Y" ;
+    sdt:overpressureLimit 103.42 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:processTemperatureMax 121.0 ;
+    sdt:processTemperatureMin -40.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 1650.0 ;
+    sdt:upperRangeLimit 10.34 ;
+    sdt:wettedMaterial "316L" .
+
+bom:BOM-003 a sdt:BOMLine ;
+    rdfs:label "BOM-003" ;
+    sdt:forModel model:3051S2TG2A2E11A1AI1 ;
+    sdt:orderedOn po:PO-01 ;
+    sdt:poLine "PO-01/030" ;
+    sdt:procurementStatus "In manufacturing" ;
+    sdt:quantity 17 ;
+    sdt:unitPrice 1530.0 .
+
+model:3051S2TG4A2E11A1AI1 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG4A2E11A1AI1" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 275.79 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 413.69 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:processTemperatureMax 121.0 ;
+    sdt:processTemperatureMin -40.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 1610.0 ;
+    sdt:upperRangeLimit 275.79 ;
+    sdt:wettedMaterial "316L" .
+
+pid:PID-082 a sdt:PID ;
+    rdfs:label "PID-082" .
+
+model:3051S2TG2A2E11A1AI1 a sdt:TransmitterModel ;
+    rdfs:label "3051S2TG2A2E11A1AI1" ;
+    sdt:gasGroup "IIC" ;
+    sdt:lowerRangeLimit -1.01 ;
+    sdt:maxWorkingPressure 10.34 ;
+    sdt:naceCompliant "N" ;
+    sdt:overpressureLimit 103.42 ;
+    sdt:processConnection "1/2\" NPT(F)" ;
+    sdt:processTemperatureMax 121.0 ;
+    sdt:processTemperatureMin -40.0 ;
+    sdt:silCapability 0 ;
+    sdt:unitPrice 1530.0 ;
+    sdt:upperRangeLimit 10.34 ;
+    sdt:wettedMaterial "316L" .
+

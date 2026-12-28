@@ -1,0 +1,99 @@
+{
+  "scenario": "S05",
+  "title": "Service becomes sour",
+  "changes": [
+    {
+      "tag": "PT-3702",
+      "field": "Sour_Service",
+      "old": "N",
+      "new": "Y",
+      "note": "sour service added"
+    },
+    {
+      "tag": "PZT-0802A",
+      "field": "Sour_Service",
+      "old": "N",
+      "new": "Y",
+      "note": "sour service added"
+    },
+    {
+      "tag": "PZT-2105A",
+      "field": "Sour_Service",
+      "old": "N",
+      "new": "Y",
+      "note": "sour service added"
+    },
+    {
+      "tag": "PT-8213",
+      "field": "Sour_Service",
+      "old": "Y",
+      "new": "N",
+      "note": "sour service removed (model over-specified, still suitable)"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-3702",
+    "PT-8213",
+    "PZT-0802A",
+    "PZT-2105A"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {
+    "PT-3702": [
+      "R5"
+    ],
+    "PZT-0802A": [
+      "R5"
+    ],
+    "PZT-2105A": [
+      "R5"
+    ]
+  },
+  "expected_pass": [
+    "PT-8213"
+  ],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-004",
+      "PO_No": "PO-01",
+      "Status": "PO released",
+      "Unit_Price_EUR": 1790.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PZT-0802A"
+      ],
+      "Committed_EUR": 1790.0,
+      "Exposure_EUR": 268.5
+    },
+    {
+      "BOM_Line": "BOM-009",
+      "PO_No": "PO-02",
+      "Status": "Delivered",
+      "Unit_Price_EUR": 3400.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PZT-2105A"
+      ],
+      "Committed_EUR": 3400.0,
+      "Exposure_EUR": 3400.0
+    },
+    {
+      "BOM_Line": "BOM-014",
+      "PO_No": "PO-02",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 1530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-3702"
+      ],
+      "Committed_EUR": 1530.0,
+      "Exposure_EUR": 918.0
+    }
+  ],
+  "committed_eur": 6720.0,
+  "exposure_eur": 4586.5,
+  "added_procurement_eur": 0.0
+}

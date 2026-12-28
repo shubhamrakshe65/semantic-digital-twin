@@ -1,0 +1,65 @@
+{
+  "scenario": "S09",
+  "title": "Several parameters changed on one tag",
+  "changes": [
+    {
+      "tag": "PT-2801",
+      "field": "Design_Pressure_Max_barg",
+      "old": "3.4323",
+      "new": "3.7755",
+      "note": "+10 %, within MWP"
+    },
+    {
+      "tag": "PT-2801",
+      "field": "Design_Temp_Max_C",
+      "old": "175.0",
+      "new": "250.0",
+      "note": "above Silicone 200 limit"
+    },
+    {
+      "tag": "PT-2801",
+      "field": "Wetted_Material",
+      "old": "SS316",
+      "new": "Hastelloy C276",
+      "note": "material upgrade"
+    },
+    {
+      "tag": "PT-2801",
+      "field": "Diaphragm_Material",
+      "old": "SS316",
+      "new": "Hastelloy C276",
+      "note": "material upgrade"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-2801"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {
+    "PT-2801": [
+      "R4",
+      "R6"
+    ]
+  },
+  "expected_pass": [],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-012",
+      "PO_No": "PO-02",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 3360.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-2801"
+      ],
+      "Committed_EUR": 3360.0,
+      "Exposure_EUR": 2016.0
+    }
+  ],
+  "committed_eur": 3360.0,
+  "exposure_eur": 2016.0,
+  "added_procurement_eur": 0.0
+}

@@ -1,0 +1,90 @@
+{
+  "scenario": "S01",
+  "title": "Design pressure above model rating",
+  "changes": [
+    {
+      "tag": "PT-0502",
+      "field": "Design_Pressure_Max_barg",
+      "old": "3.4323",
+      "new": "11.8910",
+      "note": "15 % above MWP"
+    },
+    {
+      "tag": "PT-5001",
+      "field": "Design_Pressure_Max_barg",
+      "old": "47.0719",
+      "new": "63.4225",
+      "note": "15 % above MWP"
+    },
+    {
+      "tag": "PZT-0704C",
+      "field": "Design_Pressure_Max_barg",
+      "old": "6.8647",
+      "new": "98.7191",
+      "note": "above MWP and above OPL/1.1"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-0502",
+    "PT-5001",
+    "PZT-0704C"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {
+    "PT-0502": [
+      "R1"
+    ],
+    "PT-5001": [
+      "R1"
+    ],
+    "PZT-0704C": [
+      "R1",
+      "R2"
+    ]
+  },
+  "expected_pass": [],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-003",
+      "PO_No": "PO-01",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 1530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-0502"
+      ],
+      "Committed_EUR": 1530.0,
+      "Exposure_EUR": 918.0
+    },
+    {
+      "BOM_Line": "BOM-005",
+      "PO_No": "PO-01",
+      "Status": "Delivered",
+      "Unit_Price_EUR": 1910.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PZT-0704C"
+      ],
+      "Committed_EUR": 1910.0,
+      "Exposure_EUR": 1910.0
+    },
+    {
+      "BOM_Line": "BOM-024",
+      "PO_No": "PO-03",
+      "Status": "PO released",
+      "Unit_Price_EUR": 1570.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-5001"
+      ],
+      "Committed_EUR": 1570.0,
+      "Exposure_EUR": 235.5
+    }
+  ],
+  "committed_eur": 5010.0,
+  "exposure_eur": 3063.5,
+  "added_procurement_eur": 0.0
+}

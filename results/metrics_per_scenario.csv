@@ -1,0 +1,14 @@
+Scenario,Title,Detect_Precision,Detect_Recall,False_Alarms,Check_Precision,Check_Recall,Traceability,Exposure_GT_EUR,Exposure_EUR,Exposure_Dev_EUR,Exposure_Dev_Pct,Committed_EUR,Manual_Steps,Time_s,Flagged,Failed,Lines
+S01,Design pressure above model rating,1.0,1.0,0,1.0,1.0,1.0,3063.5,3063.5,0.0,0.0,5010.0,3,0.13604516600025818,3,3,3
+S02,Design pressure increase within rating,1.0,1.0,0,,,,0.0,0.0,0.0,,0.0,0,0.12595137499738485,3,0,0
+S03,Measuring range extended,1.0,1.0,0,1.0,1.0,1.0,1186.5,1186.5,0.0,0.0,3320.0,2,0.173788499989314,3,2,2
+S04,Design temperature increase,1.0,1.0,0,1.0,1.0,1.0,2559.0,2559.0,0.0,0.0,6980.0,2,0.137066708994098,4,2,2
+S05,Service becomes sour,1.0,1.0,0,1.0,1.0,1.0,4586.5,4586.5,0.0,0.0,6720.0,3,0.16547312500188127,4,3,3
+S06,Process connection changed,1.0,1.0,0,1.0,1.0,1.0,1695.0,1695.0,0.0,0.0,6710.0,3,0.14135679198079742,3,3,3
+S07,Area reclassified / SIL added,1.0,1.0,0,1.0,1.0,1.0,2544.0,2544.0,0.0,0.0,6760.0,2,0.14181437500519678,5,2,2
+S08,Process line change affecting several tags,1.0,1.0,0,1.0,1.0,1.0,5175.0,5175.0,0.0,0.0,13800.0,8,0.14051129200379364,8,8,4
+S09,Several parameters changed on one tag,1.0,1.0,0,1.0,1.0,1.0,2016.0,2016.0,0.0,0.0,3360.0,1,0.14024274999974295,1,1,1
+S10,Quantity change (tag deleted / added),1.0,1.0,0,,,1.0,229.5,229.5,0.0,0.0,1530.0,2,0.14265445800265297,2,0,1
+S11,Editorial change only,,,0,,,,0.0,0.0,0.0,,0.0,0,0.1278077090100851,0,0,0
+S12,Full mixed revision,1.0,1.0,0,1.0,0.8571428571428571,0.875,10501.0,8965.0,-1536.0,-0.14627178363965337,13930.0,7,0.14376537498901598,12,6,7
+All,Pooled S1-S12,1.0,1.0,0,1.0,0.967741935483871,0.9655172413793104,33556.0,32020.0,-1536.0,-0.045774228155918466,68120.0,33,0.14093404199229553,48,30,28

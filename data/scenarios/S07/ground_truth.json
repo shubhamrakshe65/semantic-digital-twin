@@ -1,0 +1,94 @@
+{
+  "scenario": "S07",
+  "title": "Area reclassified / SIL added",
+  "changes": [
+    {
+      "tag": "PT-3405",
+      "field": "Gas_Group",
+      "old": "IIA&IIB",
+      "new": "IIC",
+      "note": "gas group IIA&IIB -> IIC (hydrogen)"
+    },
+    {
+      "tag": "PT-3502",
+      "field": "Gas_Group",
+      "old": "IIA&IIB",
+      "new": "IIC",
+      "note": "gas group IIA&IIB -> IIC (hydrogen)"
+    },
+    {
+      "tag": "PZT-0506B",
+      "field": "Hazardous_Area_Zone",
+      "old": "1",
+      "new": "0",
+      "note": "zone 1 -> 0"
+    },
+    {
+      "tag": "PT-3404",
+      "field": "SIL_Required",
+      "old": "0",
+      "new": "2",
+      "note": "SIL 2 added"
+    },
+    {
+      "tag": "PT-4401",
+      "field": "SIL_Required",
+      "old": "0",
+      "new": "2",
+      "note": "SIL 2 added"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-3404",
+    "PT-3405",
+    "PT-3502",
+    "PT-4401",
+    "PZT-0506B"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {
+    "PT-3404": [
+      "R9"
+    ],
+    "PT-4401": [
+      "R9"
+    ]
+  },
+  "expected_pass": [
+    "PT-3405",
+    "PT-3502",
+    "PZT-0506B"
+  ],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-017",
+      "PO_No": "PO-02",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 3400.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-3404"
+      ],
+      "Committed_EUR": 3400.0,
+      "Exposure_EUR": 2040.0
+    },
+    {
+      "BOM_Line": "BOM-019",
+      "PO_No": "PO-03",
+      "Status": "PO released",
+      "Unit_Price_EUR": 3360.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-4401"
+      ],
+      "Committed_EUR": 3360.0,
+      "Exposure_EUR": 504.0
+    }
+  ],
+  "committed_eur": 6760.0,
+  "exposure_eur": 2544.0,
+  "added_procurement_eur": 0.0
+}

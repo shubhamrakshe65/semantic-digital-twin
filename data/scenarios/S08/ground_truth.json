@@ -1,0 +1,160 @@
+{
+  "scenario": "S08",
+  "title": "Process line change affecting several tags",
+  "changes": [
+    {
+      "tag": "PT-0401",
+      "field": "Design_Pressure_Max_barg",
+      "old": "6.8647",
+      "new": "11.7680",
+      "note": "line 8\"-FG-0402 design pressure 7 -> 12 kg/cm2(g)"
+    },
+    {
+      "tag": "PT-4405",
+      "field": "Design_Pressure_Max_barg",
+      "old": "6.8647",
+      "new": "11.7680",
+      "note": "line 8\"-FG-0402 design pressure 7 -> 12 kg/cm2(g)"
+    },
+    {
+      "tag": "PZT-0402A",
+      "field": "Design_Pressure_Max_barg",
+      "old": "6.8647",
+      "new": "11.7680",
+      "note": "line 8\"-FG-0402 design pressure 7 -> 12 kg/cm2(g)"
+    },
+    {
+      "tag": "PZT-0402B",
+      "field": "Design_Pressure_Max_barg",
+      "old": "6.8647",
+      "new": "11.7680",
+      "note": "line 8\"-FG-0402 design pressure 7 -> 12 kg/cm2(g)"
+    },
+    {
+      "tag": "PZT-0402C",
+      "field": "Design_Pressure_Max_barg",
+      "old": "6.8647",
+      "new": "11.7680",
+      "note": "line 8\"-FG-0402 design pressure 7 -> 12 kg/cm2(g)"
+    },
+    {
+      "tag": "PZT-4406A",
+      "field": "Design_Pressure_Max_barg",
+      "old": "6.8647",
+      "new": "11.7680",
+      "note": "line 8\"-FG-0402 design pressure 7 -> 12 kg/cm2(g)"
+    },
+    {
+      "tag": "PZT-4406B",
+      "field": "Design_Pressure_Max_barg",
+      "old": "6.8647",
+      "new": "11.7680",
+      "note": "line 8\"-FG-0402 design pressure 7 -> 12 kg/cm2(g)"
+    },
+    {
+      "tag": "PZT-4406C",
+      "field": "Design_Pressure_Max_barg",
+      "old": "6.8647",
+      "new": "11.7680",
+      "note": "line 8\"-FG-0402 design pressure 7 -> 12 kg/cm2(g)"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-0401",
+    "PT-4405",
+    "PZT-0402A",
+    "PZT-0402B",
+    "PZT-0402C",
+    "PZT-4406A",
+    "PZT-4406B",
+    "PZT-4406C"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {
+    "PT-0401": [
+      "R1"
+    ],
+    "PT-4405": [
+      "R1"
+    ],
+    "PZT-0402A": [
+      "R1"
+    ],
+    "PZT-0402B": [
+      "R1"
+    ],
+    "PZT-0402C": [
+      "R1"
+    ],
+    "PZT-4406A": [
+      "R1"
+    ],
+    "PZT-4406B": [
+      "R1"
+    ],
+    "PZT-4406C": [
+      "R1"
+    ]
+  },
+  "expected_pass": [],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-003",
+      "PO_No": "PO-01",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 1530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-0401"
+      ],
+      "Committed_EUR": 1530.0,
+      "Exposure_EUR": 918.0
+    },
+    {
+      "BOM_Line": "BOM-004",
+      "PO_No": "PO-01",
+      "Status": "PO released",
+      "Unit_Price_EUR": 1790.0,
+      "Affected_Qty": 3,
+      "Tags": [
+        "PZT-0402A",
+        "PZT-0402B",
+        "PZT-0402C"
+      ],
+      "Committed_EUR": 5370.0,
+      "Exposure_EUR": 805.5
+    },
+    {
+      "BOM_Line": "BOM-020",
+      "PO_No": "PO-03",
+      "Status": "PO released",
+      "Unit_Price_EUR": 1530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-4405"
+      ],
+      "Committed_EUR": 1530.0,
+      "Exposure_EUR": 229.5
+    },
+    {
+      "BOM_Line": "BOM-022",
+      "PO_No": "PO-03",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 1790.0,
+      "Affected_Qty": 3,
+      "Tags": [
+        "PZT-4406A",
+        "PZT-4406B",
+        "PZT-4406C"
+      ],
+      "Committed_EUR": 5370.0,
+      "Exposure_EUR": 3222.0
+    }
+  ],
+  "committed_eur": 13800.0,
+  "exposure_eur": 5175.0,
+  "added_procurement_eur": 0.0
+}

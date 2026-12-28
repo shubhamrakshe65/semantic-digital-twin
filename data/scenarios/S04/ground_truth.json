@@ -1,0 +1,85 @@
+{
+  "scenario": "S04",
+  "title": "Design temperature increase",
+  "changes": [
+    {
+      "tag": "PT-0702",
+      "field": "Design_Temp_Max_C",
+      "old": "160.0",
+      "new": "230.0",
+      "note": "above Silicone 200 limit (205 C)"
+    },
+    {
+      "tag": "PZT-3405A",
+      "field": "Design_Temp_Max_C",
+      "old": "160.0",
+      "new": "230.0",
+      "note": "above Silicone 200 limit (205 C)"
+    },
+    {
+      "tag": "PT-2602",
+      "field": "Design_Temp_Max_C",
+      "old": "270.0",
+      "new": "290.0",
+      "note": "+20 C, within 370 C"
+    },
+    {
+      "tag": "PT-8205",
+      "field": "Design_Temp_Max_C",
+      "old": "150.0",
+      "new": "190.0",
+      "note": "+40 C, remote-mounted"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-0702",
+    "PT-2602",
+    "PT-8205",
+    "PZT-3405A"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {
+    "PT-0702": [
+      "R4"
+    ],
+    "PZT-3405A": [
+      "R4"
+    ]
+  },
+  "expected_pass": [
+    "PT-2602",
+    "PT-8205"
+  ],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-002",
+      "PO_No": "PO-01",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 3360.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-0702"
+      ],
+      "Committed_EUR": 3360.0,
+      "Exposure_EUR": 2016.0
+    },
+    {
+      "BOM_Line": "BOM-013",
+      "PO_No": "PO-02",
+      "Status": "PO released",
+      "Unit_Price_EUR": 3620.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PZT-3405A"
+      ],
+      "Committed_EUR": 3620.0,
+      "Exposure_EUR": 543.0
+    }
+  ],
+  "committed_eur": 6980.0,
+  "exposure_eur": 2559.0,
+  "added_procurement_eur": 0.0
+}

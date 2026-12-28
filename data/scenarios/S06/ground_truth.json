@@ -1,0 +1,89 @@
+{
+  "scenario": "S06",
+  "title": "Process connection changed",
+  "changes": [
+    {
+      "tag": "PT-0601",
+      "field": "Process_Connection",
+      "old": "1/2\" NPT(F)",
+      "new": "1 1/2\" Flanged",
+      "note": "threaded -> flanged"
+    },
+    {
+      "tag": "PT-8208",
+      "field": "Process_Connection",
+      "old": "1/2\" NPT(F)",
+      "new": "1 1/2\" Flanged",
+      "note": "threaded -> flanged"
+    },
+    {
+      "tag": "PT-1203",
+      "field": "Seal_Size_Rating_Face",
+      "old": "1 1/2\" 300# RF",
+      "new": "1 1/2\" 600# RF",
+      "note": "flange class 300 -> 600"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-0601",
+    "PT-1203",
+    "PT-8208"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {
+    "PT-0601": [
+      "R7"
+    ],
+    "PT-1203": [
+      "R7"
+    ],
+    "PT-8208": [
+      "R7"
+    ]
+  },
+  "expected_pass": [],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-001",
+      "PO_No": "PO-01",
+      "Status": "PO released",
+      "Unit_Price_EUR": 3530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-1203"
+      ],
+      "Committed_EUR": 3530.0,
+      "Exposure_EUR": 529.5
+    },
+    {
+      "BOM_Line": "BOM-003",
+      "PO_No": "PO-01",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 1530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-0601"
+      ],
+      "Committed_EUR": 1530.0,
+      "Exposure_EUR": 918.0
+    },
+    {
+      "BOM_Line": "BOM-028",
+      "PO_No": "PO-04",
+      "Status": "PO released",
+      "Unit_Price_EUR": 1650.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-8208"
+      ],
+      "Committed_EUR": 1650.0,
+      "Exposure_EUR": 247.5
+    }
+  ],
+  "committed_eur": 6710.0,
+  "exposure_eur": 1695.0,
+  "added_procurement_eur": 0.0
+}

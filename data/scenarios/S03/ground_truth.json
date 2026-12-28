@@ -1,0 +1,76 @@
+{
+  "scenario": "S03",
+  "title": "Measuring range extended",
+  "changes": [
+    {
+      "tag": "PT-0703",
+      "field": "Range_Max_barg",
+      "old": "9.8066",
+      "new": "12.4080",
+      "note": "20 % above URL"
+    },
+    {
+      "tag": "PZT-0402C",
+      "field": "Range_Max_barg",
+      "old": "5.884",
+      "new": "12.4080",
+      "note": "20 % above URL"
+    },
+    {
+      "tag": "PT-5204",
+      "field": "Range_Max_barg",
+      "old": "98.0665",
+      "new": "220.6320",
+      "note": "within URL"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-0703",
+    "PT-5204",
+    "PZT-0402C"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {
+    "PT-0703": [
+      "R3"
+    ],
+    "PZT-0402C": [
+      "R3"
+    ]
+  },
+  "expected_pass": [
+    "PT-5204"
+  ],
+  "uncovered_fail": {},
+  "deleted_tags": [],
+  "added_tags": [],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-003",
+      "PO_No": "PO-01",
+      "Status": "In manufacturing",
+      "Unit_Price_EUR": 1530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-0703"
+      ],
+      "Committed_EUR": 1530.0,
+      "Exposure_EUR": 918.0
+    },
+    {
+      "BOM_Line": "BOM-004",
+      "PO_No": "PO-01",
+      "Status": "PO released",
+      "Unit_Price_EUR": 1790.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PZT-0402C"
+      ],
+      "Committed_EUR": 1790.0,
+      "Exposure_EUR": 268.5
+    }
+  ],
+  "committed_eur": 3320.0,
+  "exposure_eur": 1186.5,
+  "added_procurement_eur": 0.0
+}

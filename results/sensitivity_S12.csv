@@ -1,0 +1,5 @@
+Status,Factor,Factor_Low,Factor_High,Exposure_Base_EUR,Exposure_Low_EUR,Exposure_High_EUR
+Not ordered,0.0,0.0,0.0,8965.0,8965.0,8965.0
+PO released,0.15,0.075,0.22499999999999998,8965.0,8726.5,9203.5
+In manufacturing,0.6,0.3,0.8999999999999999,8965.0,8506.0,9424.0
+Delivered,1.0,0.5,1.0,8965.0,5180.0,8965.0

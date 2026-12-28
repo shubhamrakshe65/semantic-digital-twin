@@ -1,0 +1,51 @@
+{
+  "scenario": "S10",
+  "title": "Quantity change (tag deleted / added)",
+  "changes": [
+    {
+      "tag": "PT-4402",
+      "field": "(tag deleted)",
+      "old": "PT-4402",
+      "new": "",
+      "note": "tag deleted"
+    },
+    {
+      "tag": "PT-4499",
+      "field": "(tag added)",
+      "old": "",
+      "new": "PT-4499",
+      "note": "new tag on the same service as PT-4701"
+    }
+  ],
+  "relevant_changed_tags": [
+    "PT-4402",
+    "PT-4499"
+  ],
+  "editorial_only_tags": [],
+  "expected_fail": {},
+  "expected_pass": [],
+  "uncovered_fail": {},
+  "deleted_tags": [
+    "PT-4402"
+  ],
+  "added_tags": [
+    "PT-4499"
+  ],
+  "affected_lines": [
+    {
+      "BOM_Line": "BOM-020",
+      "PO_No": "PO-03",
+      "Status": "PO released",
+      "Unit_Price_EUR": 1530.0,
+      "Affected_Qty": 1,
+      "Tags": [
+        "PT-4402"
+      ],
+      "Committed_EUR": 1530.0,
+      "Exposure_EUR": 229.5
+    }
+  ],
+  "committed_eur": 1530.0,
+  "exposure_eur": 229.5,
+  "added_procurement_eur": 0.0
+}
