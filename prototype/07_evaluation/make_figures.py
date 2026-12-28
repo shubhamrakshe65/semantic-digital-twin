@@ -127,7 +127,7 @@ def main():
 
 
 def margin_figure():
-    """Section 5.6: tags that would fail R1/R2 if the design pressure of every tag rose by x %"""
+    """Section 5.7: tags that would fail R1/R2 if the design pressure of every tag rose by x %"""
     p = os.path.join(config.RESULTS, "margin_curve.csv")
     if not os.path.exists(p):
         return

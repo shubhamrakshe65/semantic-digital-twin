@@ -24,7 +24,7 @@ def f2(v):
 
 
 def eur(v, sign=False):
-    s = f"{abs(v):,.0f}".replace(",", "{,}")
+    s = (f"{abs(v):,.0f}" if v == int(v) else f"{abs(v):,.1f}").replace(",", "{,}")
     return ("$-$" if v < 0 else ("+" if sign and v > 0 else "")) + "\\euro{}" + s
 
 
@@ -164,7 +164,7 @@ def cost_tables():
 
 
 def further_tables():
-    """Section 5.6: cost of a late change (A2) and extension test with the accuracy rule R10 (A3)."""
+    """Section 5.7: cost of a late change (A2) and extension test with the accuracy rule R10 (A3)."""
     n = lambda v: f"{v:,.0f}".replace(",", "{,}") if v == int(v) else f"{v:,.1f}".replace(",", "{,}")
     lc = pd.read_csv(os.path.join(config.RESULTS, "late_change.csv"))
     rows = ["\\begin{tabularx}{\\textwidth}{|L{1.1cm}|L{1.0cm}|Y|Y|Y|Y|}", "\\hline",
