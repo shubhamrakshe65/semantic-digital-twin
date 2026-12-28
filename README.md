@@ -80,7 +80,7 @@ The one miss is an accuracy change, which no rule in R1 to R9 checks. The option
 | File | Origin |
 |---|---|
 | `data/Instrument_Index_Rev01_parsed.csv` | Real engineering datasheets of 151 pressure transmitters, **anonymised**. Tag, equipment, line and drawing numbers are shortened; project, owner, contractor and document identifiers are removed. |
-| `data/Instrument_Index_Rev01.csv`, `data/Open_Values_Log.csv` | The same index with the open values completed by the documented rules F1 to F8. Every filled value is logged. |
+| `data/Instrument_Index_Rev01.csv`, `data/Open_Values_Log.csv` | The same index with the open values completed by the documented rules F1 to F4; every filled value is logged. The purchase fields filled by F5 to F8 and the complete log are in `data/Datasheets_Rev01_Complete.xlsx`. |
 | `data/Transmitter_Catalogue.csv`, `prototype/02_catalogue/*.csv` | Public manufacturer data (Emerson, Yokogawa, Endress+Hauser). The source of each value is given in the `Source` column. |
 | `data/Procurement_*`, prices, lead times | **Synthetic**, generated with a fixed seed (20260412). Not real offers of the named manufacturers. |
 | `data/scenarios/` | Revision 02 for scenarios S1 to S12 and their ground truth, constructed by the author. |
