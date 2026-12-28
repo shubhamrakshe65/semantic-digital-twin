@@ -10,7 +10,7 @@ Output
 - `data/Instrument_Index_Rev01_parsed.xlsx / .csv`: anonymised index, values still open in the source flagged
   (sheets Instrument_Index, Data_Dictionary, Validation)
 - `data/Instrument_Index_Rev01.csv`: complete Revision 01 after the fill rules F1 to F4
-- `data/Open_Values_Log.csv`: every filled value with its rule and basis
+- `data/Open_Values_Log.csv`: every value filled by the rules F1 to F4, with its rule and basis (F5 to F8: sheet `Open_Values_Log` of `data/Datasheets_Rev01_Complete.xlsx`)
 - `data/private_CONFIDENTIAL/`: raw text and tag mapping; confidential, excluded by `.gitignore`
 
 `extract_pdf_text.swift` needs macOS (PDFKit); `parse_datasheets.py` needs only the Python standard library.
